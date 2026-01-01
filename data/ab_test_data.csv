@@ -1,0 +1,3001 @@
+user_id,variant,campaign,impression,click,purchase
+1,control,Paid Ads,1,0,0
+2,variant,Paid Ads,1,0,0
+3,control,Email,1,0,0
+4,control,Email,1,1,0
+5,control,Paid Ads,1,1,0
+6,variant,Email,1,1,0
+7,control,Email,1,1,0
+8,control,Paid Ads,1,0,0
+9,control,Email,1,0,0
+10,variant,Organic,1,0,0
+11,control,Organic,1,0,0
+12,control,Organic,1,0,0
+13,control,Organic,1,0,0
+14,control,Paid Ads,1,0,0
+15,variant,Paid Ads,1,0,0
+16,control,Paid Ads,1,0,0
+17,variant,Organic,1,0,0
+18,variant,Organic,1,1,0
+19,variant,Email,1,1,0
+20,control,Email,1,1,0
+21,variant,Organic,1,0,0
+22,control,Organic,1,0,0
+23,variant,Organic,1,1,0
+24,variant,Organic,1,0,0
+25,variant,Email,1,0,0
+26,variant,Organic,1,0,0
+27,variant,Email,1,0,0
+28,variant,Organic,1,0,0
+29,variant,Organic,1,0,0
+30,variant,Organic,1,1,0
+31,control,Email,1,0,0
+32,control,Email,1,0,0
+33,variant,Paid Ads,1,1,1
+34,variant,Organic,1,0,0
+35,variant,Paid Ads,1,0,0
+36,control,Paid Ads,1,1,0
+37,variant,Email,1,0,0
+38,control,Email,1,0,0
+39,control,Paid Ads,1,0,0
+40,control,Organic,1,0,0
+41,control,Email,1,0,0
+42,control,Organic,1,1,0
+43,variant,Organic,1,0,0
+44,variant,Paid Ads,1,1,0
+45,variant,Paid Ads,1,0,0
+46,variant,Paid Ads,1,0,0
+47,variant,Paid Ads,1,1,0
+48,control,Email,1,0,0
+49,variant,Email,1,0,0
+50,variant,Paid Ads,1,0,0
+51,control,Email,1,0,0
+52,variant,Paid Ads,1,0,0
+53,control,Organic,1,1,0
+54,variant,Organic,1,0,0
+55,control,Organic,1,0,0
+56,variant,Paid Ads,1,0,0
+57,variant,Organic,1,1,0
+58,control,Email,1,0,0
+59,control,Organic,1,1,1
+60,control,Organic,1,1,0
+61,control,Organic,1,1,0
+62,control,Email,1,0,0
+63,control,Paid Ads,1,0,0
+64,control,Email,1,1,0
+65,control,Paid Ads,1,1,0
+66,variant,Paid Ads,1,1,0
+67,variant,Organic,1,0,0
+68,control,Paid Ads,1,0,0
+69,variant,Email,1,0,0
+70,variant,Email,1,1,1
+71,variant,Paid Ads,1,0,0
+72,variant,Organic,1,0,0
+73,control,Organic,1,1,1
+74,variant,Email,1,0,0
+75,control,Organic,1,1,0
+76,variant,Paid Ads,1,0,0
+77,variant,Paid Ads,1,0,0
+78,variant,Email,1,0,0
+79,control,Paid Ads,1,1,0
+80,variant,Email,1,0,0
+81,control,Paid Ads,1,0,0
+82,variant,Email,1,1,0
+83,control,Organic,1,0,0
+84,variant,Paid Ads,1,0,0
+85,control,Paid Ads,1,0,0
+86,control,Email,1,0,0
+87,variant,Email,1,1,0
+88,control,Paid Ads,1,0,0
+89,variant,Email,1,0,0
+90,variant,Paid Ads,1,0,0
+91,variant,Organic,1,1,1
+92,variant,Email,1,0,0
+93,variant,Paid Ads,1,0,0
+94,variant,Organic,1,0,0
+95,variant,Organic,1,0,0
+96,variant,Paid Ads,1,0,0
+97,variant,Email,1,0,0
+98,variant,Paid Ads,1,1,0
+99,variant,Organic,1,0,0
+100,control,Paid Ads,1,1,0
+101,control,Email,1,1,0
+102,variant,Organic,1,0,0
+103,variant,Paid Ads,1,0,0
+104,variant,Email,1,0,0
+105,variant,Organic,1,1,0
+106,variant,Email,1,0,0
+107,variant,Organic,1,0,0
+108,variant,Paid Ads,1,0,0
+109,variant,Email,1,1,1
+110,control,Organic,1,1,0
+111,variant,Email,1,0,0
+112,control,Email,1,1,0
+113,variant,Paid Ads,1,0,0
+114,variant,Email,1,0,0
+115,control,Organic,1,1,0
+116,variant,Organic,1,0,0
+117,control,Organic,1,0,0
+118,variant,Organic,1,0,0
+119,variant,Paid Ads,1,1,0
+120,control,Email,1,1,0
+121,variant,Paid Ads,1,1,0
+122,control,Email,1,1,0
+123,variant,Email,1,0,0
+124,control,Email,1,0,0
+125,control,Paid Ads,1,0,0
+126,variant,Email,1,0,0
+127,variant,Paid Ads,1,0,0
+128,control,Organic,1,1,0
+129,variant,Organic,1,0,0
+130,variant,Email,1,0,0
+131,variant,Paid Ads,1,0,0
+132,control,Organic,1,0,0
+133,control,Paid Ads,1,1,0
+134,control,Paid Ads,1,0,0
+135,control,Email,1,0,0
+136,control,Organic,1,1,0
+137,control,Email,1,0,0
+138,control,Email,1,0,0
+139,control,Organic,1,0,0
+140,control,Organic,1,1,0
+141,variant,Paid Ads,1,1,0
+142,control,Organic,1,1,0
+143,variant,Paid Ads,1,0,0
+144,variant,Paid Ads,1,1,0
+145,variant,Paid Ads,1,0,0
+146,control,Organic,1,0,0
+147,control,Email,1,0,0
+148,control,Paid Ads,1,0,0
+149,control,Email,1,0,0
+150,variant,Email,1,1,0
+151,control,Organic,1,1,0
+152,control,Email,1,0,0
+153,control,Email,1,0,0
+154,control,Organic,1,0,0
+155,control,Paid Ads,1,0,0
+156,variant,Email,1,0,0
+157,control,Organic,1,0,0
+158,variant,Email,1,1,1
+159,control,Email,1,0,0
+160,variant,Paid Ads,1,0,0
+161,control,Email,1,0,0
+162,control,Organic,1,0,0
+163,variant,Email,1,0,0
+164,variant,Paid Ads,1,1,0
+165,variant,Paid Ads,1,0,0
+166,control,Organic,1,1,0
+167,variant,Paid Ads,1,0,0
+168,control,Email,1,0,0
+169,control,Paid Ads,1,0,0
+170,variant,Organic,1,1,0
+171,variant,Paid Ads,1,0,0
+172,control,Paid Ads,1,1,0
+173,control,Paid Ads,1,0,0
+174,variant,Organic,1,1,0
+175,variant,Paid Ads,1,0,0
+176,variant,Paid Ads,1,1,0
+177,control,Email,1,0,0
+178,control,Organic,1,1,0
+179,control,Paid Ads,1,0,0
+180,control,Organic,1,0,0
+181,control,Paid Ads,1,0,0
+182,control,Paid Ads,1,1,0
+183,variant,Paid Ads,1,0,0
+184,control,Email,1,1,0
+185,control,Email,1,0,0
+186,control,Email,1,0,0
+187,variant,Organic,1,0,0
+188,control,Organic,1,1,0
+189,control,Email,1,1,0
+190,variant,Organic,1,1,0
+191,control,Paid Ads,1,0,0
+192,control,Paid Ads,1,1,0
+193,control,Paid Ads,1,1,0
+194,control,Email,1,0,0
+195,control,Organic,1,1,0
+196,variant,Email,1,1,0
+197,variant,Organic,1,1,1
+198,variant,Paid Ads,1,1,0
+199,control,Email,1,0,0
+200,control,Organic,1,0,0
+201,control,Organic,1,1,0
+202,variant,Paid Ads,1,0,0
+203,control,Email,1,1,0
+204,control,Email,1,1,0
+205,variant,Email,1,1,1
+206,control,Paid Ads,1,1,0
+207,variant,Email,1,0,0
+208,variant,Paid Ads,1,0,0
+209,variant,Paid Ads,1,0,0
+210,control,Paid Ads,1,0,0
+211,control,Organic,1,0,0
+212,control,Email,1,0,0
+213,control,Email,1,1,0
+214,control,Paid Ads,1,1,0
+215,control,Paid Ads,1,0,0
+216,control,Email,1,0,0
+217,variant,Paid Ads,1,1,0
+218,control,Email,1,0,0
+219,variant,Organic,1,0,0
+220,control,Paid Ads,1,0,0
+221,control,Email,1,1,0
+222,control,Paid Ads,1,0,0
+223,variant,Email,1,1,0
+224,variant,Email,1,0,0
+225,variant,Paid Ads,1,0,0
+226,variant,Organic,1,0,0
+227,control,Email,1,0,0
+228,variant,Email,1,1,0
+229,control,Email,1,1,0
+230,control,Organic,1,1,0
+231,variant,Organic,1,0,0
+232,variant,Paid Ads,1,1,0
+233,variant,Organic,1,1,0
+234,variant,Paid Ads,1,1,0
+235,variant,Paid Ads,1,0,0
+236,variant,Organic,1,0,0
+237,variant,Paid Ads,1,0,0
+238,variant,Organic,1,1,0
+239,control,Paid Ads,1,0,0
+240,variant,Organic,1,0,0
+241,variant,Organic,1,1,0
+242,control,Paid Ads,1,1,0
+243,variant,Email,1,1,0
+244,control,Paid Ads,1,0,0
+245,control,Organic,1,1,1
+246,variant,Email,1,0,0
+247,control,Paid Ads,1,0,0
+248,control,Paid Ads,1,0,0
+249,control,Paid Ads,1,0,0
+250,control,Email,1,0,0
+251,variant,Organic,1,1,0
+252,control,Paid Ads,1,0,0
+253,variant,Paid Ads,1,1,0
+254,control,Paid Ads,1,0,0
+255,control,Paid Ads,1,0,0
+256,control,Paid Ads,1,0,0
+257,control,Organic,1,0,0
+258,variant,Organic,1,1,0
+259,variant,Paid Ads,1,0,0
+260,control,Email,1,0,0
+261,control,Organic,1,0,0
+262,variant,Email,1,0,0
+263,control,Organic,1,1,0
+264,control,Paid Ads,1,0,0
+265,control,Organic,1,1,0
+266,variant,Paid Ads,1,1,0
+267,variant,Organic,1,1,0
+268,variant,Paid Ads,1,1,0
+269,control,Paid Ads,1,0,0
+270,control,Paid Ads,1,1,0
+271,variant,Paid Ads,1,1,1
+272,variant,Email,1,0,0
+273,variant,Paid Ads,1,0,0
+274,variant,Email,1,0,0
+275,control,Email,1,1,0
+276,variant,Paid Ads,1,1,0
+277,control,Email,1,0,0
+278,variant,Organic,1,0,0
+279,control,Paid Ads,1,0,0
+280,variant,Email,1,0,0
+281,variant,Paid Ads,1,1,0
+282,variant,Paid Ads,1,0,0
+283,variant,Paid Ads,1,0,0
+284,control,Email,1,1,0
+285,variant,Organic,1,1,0
+286,control,Organic,1,0,0
+287,control,Email,1,1,0
+288,control,Paid Ads,1,0,0
+289,control,Email,1,0,0
+290,variant,Email,1,0,0
+291,control,Email,1,0,0
+292,control,Paid Ads,1,0,0
+293,control,Email,1,1,0
+294,variant,Paid Ads,1,1,0
+295,variant,Email,1,1,0
+296,variant,Organic,1,0,0
+297,variant,Email,1,1,0
+298,control,Email,1,0,0
+299,control,Organic,1,0,0
+300,variant,Paid Ads,1,0,0
+301,control,Paid Ads,1,0,0
+302,control,Email,1,1,0
+303,control,Organic,1,0,0
+304,variant,Paid Ads,1,0,0
+305,variant,Email,1,1,0
+306,control,Organic,1,0,0
+307,variant,Paid Ads,1,0,0
+308,variant,Paid Ads,1,0,0
+309,variant,Organic,1,1,0
+310,variant,Organic,1,1,0
+311,variant,Organic,1,0,0
+312,control,Organic,1,0,0
+313,variant,Email,1,0,0
+314,control,Organic,1,1,0
+315,control,Paid Ads,1,0,0
+316,variant,Paid Ads,1,0,0
+317,control,Email,1,0,0
+318,control,Paid Ads,1,0,0
+319,control,Paid Ads,1,0,0
+320,variant,Organic,1,1,0
+321,variant,Paid Ads,1,0,0
+322,control,Email,1,0,0
+323,variant,Organic,1,1,0
+324,variant,Organic,1,1,0
+325,variant,Email,1,0,0
+326,variant,Organic,1,0,0
+327,control,Organic,1,0,0
+328,control,Email,1,1,0
+329,variant,Organic,1,0,0
+330,variant,Email,1,1,0
+331,control,Email,1,1,0
+332,control,Paid Ads,1,0,0
+333,variant,Paid Ads,1,0,0
+334,control,Organic,1,0,0
+335,variant,Organic,1,0,0
+336,variant,Email,1,0,0
+337,control,Organic,1,1,0
+338,control,Email,1,1,0
+339,variant,Email,1,0,0
+340,variant,Organic,1,1,0
+341,control,Email,1,0,0
+342,variant,Paid Ads,1,0,0
+343,control,Organic,1,0,0
+344,variant,Paid Ads,1,1,0
+345,control,Organic,1,1,0
+346,control,Email,1,1,0
+347,control,Organic,1,0,0
+348,variant,Paid Ads,1,0,0
+349,variant,Email,1,0,0
+350,control,Organic,1,0,0
+351,variant,Organic,1,1,1
+352,control,Organic,1,1,0
+353,control,Paid Ads,1,1,0
+354,variant,Paid Ads,1,0,0
+355,variant,Organic,1,0,0
+356,control,Email,1,0,0
+357,variant,Email,1,0,0
+358,variant,Paid Ads,1,0,0
+359,control,Email,1,1,0
+360,control,Paid Ads,1,1,0
+361,variant,Organic,1,0,0
+362,control,Paid Ads,1,0,0
+363,control,Paid Ads,1,0,0
+364,variant,Organic,1,0,0
+365,control,Email,1,1,0
+366,control,Paid Ads,1,0,0
+367,variant,Paid Ads,1,0,0
+368,variant,Organic,1,0,0
+369,control,Email,1,1,0
+370,control,Paid Ads,1,0,0
+371,variant,Organic,1,0,0
+372,variant,Paid Ads,1,0,0
+373,variant,Organic,1,1,1
+374,variant,Email,1,1,0
+375,control,Email,1,0,0
+376,variant,Email,1,1,0
+377,variant,Email,1,1,1
+378,control,Paid Ads,1,1,1
+379,variant,Paid Ads,1,1,0
+380,control,Email,1,1,0
+381,variant,Email,1,0,0
+382,variant,Email,1,1,0
+383,variant,Paid Ads,1,0,0
+384,control,Email,1,1,0
+385,control,Email,1,0,0
+386,variant,Email,1,1,0
+387,control,Organic,1,1,0
+388,control,Email,1,0,0
+389,control,Organic,1,1,0
+390,control,Organic,1,0,0
+391,control,Email,1,1,0
+392,control,Organic,1,0,0
+393,variant,Email,1,0,0
+394,variant,Paid Ads,1,1,0
+395,control,Paid Ads,1,0,0
+396,variant,Paid Ads,1,1,0
+397,variant,Paid Ads,1,0,0
+398,variant,Organic,1,0,0
+399,variant,Email,1,0,0
+400,control,Email,1,0,0
+401,variant,Email,1,0,0
+402,variant,Paid Ads,1,0,0
+403,control,Paid Ads,1,0,0
+404,control,Email,1,0,0
+405,variant,Paid Ads,1,1,0
+406,variant,Email,1,1,0
+407,variant,Email,1,0,0
+408,variant,Email,1,1,0
+409,variant,Email,1,0,0
+410,variant,Email,1,1,0
+411,control,Email,1,1,0
+412,variant,Email,1,1,0
+413,variant,Paid Ads,1,0,0
+414,control,Email,1,1,1
+415,control,Email,1,0,0
+416,control,Paid Ads,1,1,0
+417,control,Paid Ads,1,0,0
+418,variant,Paid Ads,1,1,0
+419,variant,Email,1,1,0
+420,variant,Organic,1,1,0
+421,variant,Organic,1,0,0
+422,variant,Paid Ads,1,1,0
+423,variant,Organic,1,0,0
+424,control,Paid Ads,1,1,0
+425,variant,Email,1,0,0
+426,control,Organic,1,0,0
+427,control,Email,1,0,0
+428,variant,Organic,1,0,0
+429,control,Email,1,0,0
+430,variant,Organic,1,0,0
+431,control,Email,1,0,0
+432,variant,Email,1,1,0
+433,control,Organic,1,1,0
+434,variant,Email,1,0,0
+435,variant,Email,1,0,0
+436,variant,Email,1,0,0
+437,variant,Organic,1,0,0
+438,variant,Organic,1,1,0
+439,control,Email,1,1,0
+440,control,Email,1,0,0
+441,control,Organic,1,0,0
+442,variant,Organic,1,0,0
+443,control,Email,1,1,0
+444,variant,Email,1,1,0
+445,variant,Email,1,0,0
+446,control,Paid Ads,1,0,0
+447,control,Organic,1,1,0
+448,variant,Paid Ads,1,1,0
+449,control,Organic,1,0,0
+450,variant,Organic,1,0,0
+451,variant,Organic,1,0,0
+452,variant,Organic,1,0,0
+453,variant,Organic,1,0,0
+454,variant,Organic,1,0,0
+455,control,Organic,1,1,0
+456,control,Paid Ads,1,0,0
+457,variant,Email,1,1,0
+458,variant,Email,1,0,0
+459,control,Paid Ads,1,0,0
+460,control,Paid Ads,1,1,0
+461,variant,Paid Ads,1,0,0
+462,control,Paid Ads,1,1,0
+463,variant,Organic,1,0,0
+464,control,Email,1,0,0
+465,variant,Organic,1,1,0
+466,control,Email,1,0,0
+467,variant,Email,1,1,0
+468,control,Paid Ads,1,0,0
+469,control,Organic,1,0,0
+470,variant,Paid Ads,1,0,0
+471,control,Organic,1,0,0
+472,variant,Email,1,1,0
+473,control,Paid Ads,1,1,0
+474,variant,Paid Ads,1,0,0
+475,control,Email,1,0,0
+476,variant,Email,1,1,0
+477,control,Email,1,1,0
+478,variant,Paid Ads,1,0,0
+479,control,Organic,1,0,0
+480,variant,Paid Ads,1,0,0
+481,variant,Organic,1,1,0
+482,variant,Paid Ads,1,0,0
+483,control,Paid Ads,1,0,0
+484,variant,Email,1,1,0
+485,control,Organic,1,0,0
+486,variant,Paid Ads,1,0,0
+487,control,Paid Ads,1,0,0
+488,variant,Email,1,0,0
+489,control,Email,1,0,0
+490,control,Organic,1,0,0
+491,variant,Paid Ads,1,0,0
+492,control,Organic,1,0,0
+493,control,Paid Ads,1,1,0
+494,variant,Organic,1,1,0
+495,control,Email,1,0,0
+496,control,Paid Ads,1,0,0
+497,control,Organic,1,0,0
+498,variant,Email,1,0,0
+499,control,Email,1,0,0
+500,variant,Organic,1,1,0
+501,control,Paid Ads,1,0,0
+502,control,Paid Ads,1,0,0
+503,control,Email,1,0,0
+504,variant,Paid Ads,1,1,0
+505,control,Paid Ads,1,0,0
+506,control,Paid Ads,1,1,0
+507,variant,Email,1,0,0
+508,control,Organic,1,1,0
+509,variant,Paid Ads,1,1,0
+510,variant,Email,1,0,0
+511,control,Email,1,0,0
+512,variant,Organic,1,0,0
+513,control,Paid Ads,1,0,0
+514,variant,Paid Ads,1,1,0
+515,variant,Organic,1,1,0
+516,control,Organic,1,1,0
+517,variant,Email,1,1,0
+518,variant,Email,1,0,0
+519,variant,Organic,1,0,0
+520,variant,Paid Ads,1,1,0
+521,variant,Email,1,0,0
+522,control,Email,1,1,0
+523,variant,Paid Ads,1,0,0
+524,control,Email,1,0,0
+525,variant,Paid Ads,1,1,0
+526,control,Paid Ads,1,0,0
+527,control,Paid Ads,1,1,0
+528,variant,Organic,1,1,1
+529,variant,Organic,1,1,0
+530,variant,Organic,1,1,0
+531,control,Paid Ads,1,0,0
+532,variant,Paid Ads,1,1,1
+533,control,Organic,1,0,0
+534,control,Email,1,0,0
+535,control,Paid Ads,1,1,0
+536,variant,Email,1,0,0
+537,variant,Email,1,0,0
+538,control,Paid Ads,1,0,0
+539,control,Paid Ads,1,0,0
+540,variant,Email,1,1,0
+541,control,Email,1,0,0
+542,variant,Organic,1,1,0
+543,control,Organic,1,1,0
+544,variant,Paid Ads,1,1,0
+545,control,Organic,1,0,0
+546,variant,Organic,1,1,0
+547,control,Organic,1,0,0
+548,variant,Organic,1,1,0
+549,variant,Email,1,0,0
+550,control,Paid Ads,1,1,0
+551,control,Organic,1,1,0
+552,variant,Email,1,0,0
+553,control,Email,1,0,0
+554,variant,Email,1,1,0
+555,control,Organic,1,0,0
+556,variant,Organic,1,1,0
+557,variant,Paid Ads,1,0,0
+558,variant,Organic,1,0,0
+559,variant,Organic,1,1,0
+560,variant,Email,1,1,0
+561,variant,Paid Ads,1,1,0
+562,control,Organic,1,0,0
+563,control,Organic,1,1,0
+564,control,Email,1,1,0
+565,variant,Email,1,1,0
+566,variant,Organic,1,1,0
+567,variant,Paid Ads,1,0,0
+568,variant,Paid Ads,1,0,0
+569,control,Email,1,0,0
+570,control,Email,1,1,1
+571,variant,Organic,1,0,0
+572,control,Email,1,1,0
+573,control,Organic,1,0,0
+574,variant,Paid Ads,1,1,0
+575,control,Paid Ads,1,1,0
+576,variant,Organic,1,0,0
+577,control,Email,1,0,0
+578,variant,Paid Ads,1,0,0
+579,variant,Email,1,1,1
+580,variant,Paid Ads,1,1,0
+581,variant,Organic,1,0,0
+582,control,Organic,1,1,0
+583,variant,Organic,1,0,0
+584,variant,Paid Ads,1,0,0
+585,variant,Email,1,1,0
+586,control,Email,1,0,0
+587,variant,Email,1,0,0
+588,control,Paid Ads,1,0,0
+589,variant,Paid Ads,1,0,0
+590,control,Paid Ads,1,0,0
+591,control,Paid Ads,1,0,0
+592,variant,Paid Ads,1,1,1
+593,control,Email,1,0,0
+594,variant,Paid Ads,1,0,0
+595,variant,Paid Ads,1,0,0
+596,variant,Email,1,0,0
+597,control,Paid Ads,1,1,0
+598,control,Email,1,1,0
+599,variant,Email,1,0,0
+600,variant,Organic,1,1,1
+601,control,Organic,1,0,0
+602,variant,Organic,1,0,0
+603,variant,Organic,1,0,0
+604,variant,Paid Ads,1,0,0
+605,control,Organic,1,0,0
+606,control,Email,1,1,0
+607,control,Paid Ads,1,0,0
+608,variant,Organic,1,1,0
+609,variant,Email,1,0,0
+610,variant,Paid Ads,1,0,0
+611,control,Paid Ads,1,1,0
+612,variant,Organic,1,0,0
+613,variant,Paid Ads,1,0,0
+614,variant,Email,1,1,0
+615,variant,Paid Ads,1,1,0
+616,control,Email,1,1,1
+617,control,Paid Ads,1,1,0
+618,variant,Organic,1,1,0
+619,control,Email,1,1,1
+620,control,Paid Ads,1,0,0
+621,variant,Paid Ads,1,0,0
+622,variant,Paid Ads,1,0,0
+623,control,Email,1,0,0
+624,variant,Email,1,1,0
+625,control,Email,1,1,0
+626,variant,Organic,1,1,0
+627,control,Organic,1,0,0
+628,variant,Email,1,1,0
+629,control,Paid Ads,1,0,0
+630,control,Organic,1,1,0
+631,control,Email,1,0,0
+632,variant,Paid Ads,1,0,0
+633,control,Organic,1,0,0
+634,control,Paid Ads,1,0,0
+635,variant,Paid Ads,1,1,0
+636,variant,Paid Ads,1,1,0
+637,control,Paid Ads,1,1,0
+638,control,Organic,1,0,0
+639,variant,Organic,1,0,0
+640,variant,Organic,1,1,0
+641,variant,Email,1,1,1
+642,variant,Organic,1,0,0
+643,variant,Paid Ads,1,0,0
+644,control,Organic,1,1,0
+645,variant,Paid Ads,1,0,0
+646,control,Email,1,0,0
+647,control,Paid Ads,1,0,0
+648,control,Paid Ads,1,0,0
+649,variant,Paid Ads,1,1,0
+650,control,Email,1,1,0
+651,control,Organic,1,0,0
+652,variant,Organic,1,0,0
+653,control,Email,1,0,0
+654,control,Paid Ads,1,0,0
+655,variant,Organic,1,0,0
+656,control,Email,1,1,0
+657,control,Organic,1,0,0
+658,control,Email,1,0,0
+659,variant,Paid Ads,1,0,0
+660,variant,Organic,1,0,0
+661,variant,Email,1,0,0
+662,control,Organic,1,0,0
+663,control,Organic,1,1,0
+664,variant,Organic,1,0,0
+665,control,Organic,1,0,0
+666,control,Email,1,1,0
+667,variant,Paid Ads,1,1,1
+668,variant,Email,1,1,1
+669,control,Email,1,1,0
+670,control,Email,1,0,0
+671,control,Paid Ads,1,0,0
+672,variant,Organic,1,0,0
+673,variant,Organic,1,1,1
+674,variant,Organic,1,1,0
+675,variant,Paid Ads,1,0,0
+676,control,Organic,1,0,0
+677,variant,Paid Ads,1,1,0
+678,variant,Organic,1,0,0
+679,variant,Organic,1,0,0
+680,variant,Email,1,1,1
+681,variant,Paid Ads,1,1,0
+682,control,Email,1,1,0
+683,control,Email,1,1,0
+684,variant,Email,1,0,0
+685,control,Paid Ads,1,1,0
+686,variant,Paid Ads,1,1,0
+687,variant,Organic,1,0,0
+688,control,Email,1,0,0
+689,control,Organic,1,0,0
+690,variant,Email,1,0,0
+691,variant,Paid Ads,1,1,0
+692,variant,Paid Ads,1,1,1
+693,control,Paid Ads,1,0,0
+694,variant,Email,1,0,0
+695,variant,Paid Ads,1,1,0
+696,variant,Email,1,0,0
+697,control,Organic,1,0,0
+698,variant,Email,1,1,0
+699,variant,Organic,1,0,0
+700,control,Email,1,0,0
+701,variant,Organic,1,0,0
+702,variant,Paid Ads,1,0,0
+703,control,Organic,1,1,0
+704,variant,Paid Ads,1,0,0
+705,control,Paid Ads,1,0,0
+706,control,Organic,1,1,0
+707,variant,Email,1,1,0
+708,variant,Email,1,0,0
+709,variant,Email,1,0,0
+710,variant,Email,1,1,0
+711,control,Email,1,0,0
+712,variant,Paid Ads,1,0,0
+713,control,Email,1,1,0
+714,variant,Paid Ads,1,1,1
+715,variant,Paid Ads,1,1,0
+716,variant,Paid Ads,1,1,0
+717,control,Organic,1,1,0
+718,variant,Organic,1,0,0
+719,variant,Paid Ads,1,1,0
+720,variant,Organic,1,0,0
+721,variant,Email,1,0,0
+722,control,Email,1,1,0
+723,variant,Paid Ads,1,0,0
+724,control,Email,1,0,0
+725,control,Paid Ads,1,1,0
+726,control,Paid Ads,1,0,0
+727,control,Email,1,0,0
+728,control,Organic,1,0,0
+729,control,Email,1,1,0
+730,variant,Email,1,1,0
+731,control,Paid Ads,1,0,0
+732,control,Paid Ads,1,1,0
+733,control,Paid Ads,1,0,0
+734,variant,Paid Ads,1,1,1
+735,variant,Organic,1,0,0
+736,control,Organic,1,0,0
+737,variant,Organic,1,1,0
+738,control,Paid Ads,1,0,0
+739,control,Paid Ads,1,0,0
+740,variant,Paid Ads,1,1,0
+741,control,Organic,1,1,0
+742,variant,Paid Ads,1,0,0
+743,variant,Email,1,0,0
+744,control,Email,1,0,0
+745,control,Paid Ads,1,0,0
+746,variant,Email,1,0,0
+747,control,Email,1,1,0
+748,control,Organic,1,1,0
+749,control,Paid Ads,1,0,0
+750,variant,Paid Ads,1,0,0
+751,variant,Organic,1,0,0
+752,control,Email,1,0,0
+753,variant,Email,1,1,0
+754,variant,Paid Ads,1,0,0
+755,variant,Email,1,0,0
+756,variant,Organic,1,1,0
+757,variant,Organic,1,0,0
+758,control,Paid Ads,1,1,0
+759,control,Organic,1,0,0
+760,control,Organic,1,1,0
+761,variant,Paid Ads,1,1,0
+762,variant,Organic,1,1,0
+763,control,Organic,1,1,0
+764,variant,Organic,1,0,0
+765,control,Email,1,0,0
+766,control,Paid Ads,1,1,0
+767,control,Paid Ads,1,1,0
+768,variant,Paid Ads,1,0,0
+769,variant,Email,1,0,0
+770,control,Email,1,0,0
+771,control,Paid Ads,1,0,0
+772,control,Email,1,0,0
+773,control,Paid Ads,1,1,0
+774,variant,Email,1,0,0
+775,variant,Organic,1,0,0
+776,control,Organic,1,0,0
+777,control,Paid Ads,1,1,0
+778,variant,Email,1,1,0
+779,variant,Email,1,0,0
+780,control,Organic,1,0,0
+781,control,Organic,1,1,0
+782,control,Email,1,0,0
+783,variant,Email,1,0,0
+784,variant,Email,1,0,0
+785,variant,Email,1,1,0
+786,control,Email,1,0,0
+787,control,Email,1,0,0
+788,variant,Paid Ads,1,0,0
+789,variant,Email,1,0,0
+790,control,Organic,1,0,0
+791,variant,Paid Ads,1,1,0
+792,variant,Email,1,0,0
+793,control,Organic,1,1,1
+794,variant,Paid Ads,1,1,0
+795,control,Organic,1,1,0
+796,control,Email,1,1,0
+797,control,Email,1,0,0
+798,control,Email,1,0,0
+799,control,Email,1,1,0
+800,control,Paid Ads,1,1,1
+801,control,Paid Ads,1,1,1
+802,variant,Organic,1,0,0
+803,control,Email,1,1,0
+804,control,Organic,1,0,0
+805,variant,Paid Ads,1,1,0
+806,variant,Email,1,1,0
+807,variant,Email,1,0,0
+808,control,Paid Ads,1,1,0
+809,variant,Paid Ads,1,0,0
+810,control,Paid Ads,1,0,0
+811,control,Paid Ads,1,0,0
+812,control,Paid Ads,1,1,0
+813,control,Email,1,1,0
+814,variant,Paid Ads,1,1,1
+815,variant,Email,1,0,0
+816,control,Email,1,1,0
+817,control,Paid Ads,1,1,0
+818,control,Paid Ads,1,0,0
+819,variant,Email,1,1,1
+820,control,Paid Ads,1,0,0
+821,control,Paid Ads,1,1,1
+822,variant,Paid Ads,1,0,0
+823,variant,Organic,1,0,0
+824,control,Email,1,0,0
+825,variant,Organic,1,1,0
+826,variant,Paid Ads,1,0,0
+827,control,Organic,1,0,0
+828,variant,Paid Ads,1,1,0
+829,control,Organic,1,1,0
+830,variant,Paid Ads,1,0,0
+831,control,Organic,1,0,0
+832,control,Organic,1,0,0
+833,control,Organic,1,0,0
+834,variant,Email,1,1,0
+835,control,Organic,1,1,1
+836,variant,Email,1,1,1
+837,control,Paid Ads,1,0,0
+838,control,Organic,1,1,0
+839,variant,Paid Ads,1,0,0
+840,control,Paid Ads,1,1,0
+841,control,Organic,1,1,0
+842,variant,Email,1,1,1
+843,control,Organic,1,1,0
+844,control,Paid Ads,1,0,0
+845,control,Paid Ads,1,1,0
+846,control,Organic,1,0,0
+847,variant,Email,1,1,0
+848,variant,Email,1,0,0
+849,control,Paid Ads,1,1,0
+850,variant,Paid Ads,1,0,0
+851,control,Email,1,0,0
+852,variant,Organic,1,0,0
+853,control,Paid Ads,1,1,0
+854,control,Email,1,1,0
+855,control,Paid Ads,1,0,0
+856,control,Organic,1,0,0
+857,control,Email,1,1,1
+858,control,Paid Ads,1,0,0
+859,variant,Organic,1,0,0
+860,control,Paid Ads,1,0,0
+861,variant,Organic,1,0,0
+862,control,Organic,1,0,0
+863,variant,Email,1,0,0
+864,variant,Organic,1,0,0
+865,variant,Paid Ads,1,0,0
+866,control,Organic,1,0,0
+867,control,Organic,1,0,0
+868,variant,Email,1,0,0
+869,control,Organic,1,1,1
+870,variant,Organic,1,0,0
+871,control,Paid Ads,1,0,0
+872,variant,Email,1,0,0
+873,variant,Email,1,0,0
+874,control,Email,1,0,0
+875,variant,Organic,1,0,0
+876,control,Email,1,1,0
+877,variant,Organic,1,0,0
+878,variant,Organic,1,1,0
+879,control,Paid Ads,1,0,0
+880,control,Paid Ads,1,0,0
+881,control,Paid Ads,1,0,0
+882,variant,Paid Ads,1,0,0
+883,control,Paid Ads,1,0,0
+884,variant,Organic,1,1,0
+885,variant,Organic,1,0,0
+886,control,Email,1,1,0
+887,control,Organic,1,1,0
+888,variant,Organic,1,0,0
+889,variant,Paid Ads,1,0,0
+890,control,Organic,1,0,0
+891,control,Paid Ads,1,0,0
+892,control,Email,1,0,0
+893,control,Email,1,0,0
+894,control,Organic,1,0,0
+895,variant,Email,1,0,0
+896,variant,Organic,1,1,1
+897,variant,Email,1,1,0
+898,variant,Paid Ads,1,1,0
+899,control,Paid Ads,1,0,0
+900,control,Paid Ads,1,0,0
+901,control,Paid Ads,1,0,0
+902,variant,Organic,1,0,0
+903,variant,Email,1,0,0
+904,control,Organic,1,1,1
+905,control,Paid Ads,1,1,1
+906,variant,Organic,1,0,0
+907,variant,Email,1,0,0
+908,control,Organic,1,0,0
+909,control,Email,1,0,0
+910,variant,Organic,1,0,0
+911,control,Email,1,0,0
+912,control,Email,1,0,0
+913,control,Paid Ads,1,1,0
+914,variant,Email,1,1,0
+915,variant,Paid Ads,1,1,0
+916,variant,Paid Ads,1,0,0
+917,variant,Paid Ads,1,0,0
+918,variant,Organic,1,0,0
+919,variant,Organic,1,0,0
+920,variant,Organic,1,0,0
+921,control,Organic,1,1,0
+922,control,Email,1,1,0
+923,control,Email,1,0,0
+924,control,Organic,1,0,0
+925,control,Email,1,1,0
+926,control,Email,1,0,0
+927,control,Paid Ads,1,0,0
+928,variant,Paid Ads,1,0,0
+929,variant,Paid Ads,1,1,1
+930,control,Paid Ads,1,1,0
+931,control,Email,1,0,0
+932,variant,Organic,1,1,0
+933,control,Email,1,1,0
+934,control,Email,1,0,0
+935,variant,Email,1,0,0
+936,control,Paid Ads,1,0,0
+937,variant,Paid Ads,1,1,0
+938,control,Paid Ads,1,0,0
+939,variant,Organic,1,1,0
+940,variant,Email,1,0,0
+941,variant,Organic,1,1,0
+942,control,Paid Ads,1,0,0
+943,variant,Organic,1,0,0
+944,control,Email,1,1,0
+945,control,Email,1,1,0
+946,control,Paid Ads,1,1,0
+947,control,Paid Ads,1,0,0
+948,variant,Organic,1,1,0
+949,variant,Paid Ads,1,0,0
+950,control,Paid Ads,1,0,0
+951,control,Email,1,0,0
+952,variant,Paid Ads,1,0,0
+953,control,Paid Ads,1,0,0
+954,variant,Email,1,1,0
+955,control,Email,1,0,0
+956,control,Organic,1,1,0
+957,variant,Paid Ads,1,0,0
+958,control,Email,1,0,0
+959,variant,Organic,1,0,0
+960,control,Organic,1,1,0
+961,control,Paid Ads,1,1,0
+962,control,Paid Ads,1,1,1
+963,variant,Organic,1,1,1
+964,control,Email,1,0,0
+965,control,Organic,1,0,0
+966,control,Paid Ads,1,1,0
+967,control,Email,1,0,0
+968,variant,Email,1,0,0
+969,variant,Organic,1,0,0
+970,control,Paid Ads,1,1,0
+971,variant,Organic,1,0,0
+972,control,Organic,1,0,0
+973,control,Organic,1,0,0
+974,control,Email,1,0,0
+975,variant,Email,1,0,0
+976,variant,Paid Ads,1,0,0
+977,variant,Paid Ads,1,1,0
+978,variant,Organic,1,0,0
+979,variant,Organic,1,0,0
+980,variant,Organic,1,1,0
+981,variant,Paid Ads,1,0,0
+982,variant,Email,1,0,0
+983,variant,Email,1,1,0
+984,control,Organic,1,0,0
+985,variant,Organic,1,1,1
+986,variant,Organic,1,1,1
+987,variant,Organic,1,1,0
+988,variant,Paid Ads,1,0,0
+989,variant,Email,1,0,0
+990,variant,Organic,1,0,0
+991,variant,Paid Ads,1,0,0
+992,variant,Organic,1,1,0
+993,variant,Organic,1,0,0
+994,variant,Email,1,0,0
+995,variant,Organic,1,0,0
+996,control,Email,1,0,0
+997,control,Email,1,0,0
+998,variant,Email,1,1,1
+999,variant,Paid Ads,1,0,0
+1000,control,Paid Ads,1,1,0
+1001,variant,Email,1,1,0
+1002,control,Organic,1,0,0
+1003,control,Email,1,0,0
+1004,control,Organic,1,0,0
+1005,control,Email,1,1,0
+1006,control,Organic,1,0,0
+1007,variant,Paid Ads,1,0,0
+1008,control,Organic,1,0,0
+1009,variant,Email,1,1,0
+1010,variant,Paid Ads,1,0,0
+1011,control,Organic,1,0,0
+1012,control,Organic,1,1,0
+1013,variant,Organic,1,0,0
+1014,control,Organic,1,1,0
+1015,control,Organic,1,1,0
+1016,variant,Paid Ads,1,1,0
+1017,variant,Paid Ads,1,0,0
+1018,control,Paid Ads,1,1,0
+1019,variant,Paid Ads,1,1,0
+1020,control,Email,1,0,0
+1021,control,Paid Ads,1,0,0
+1022,control,Organic,1,0,0
+1023,variant,Organic,1,0,0
+1024,variant,Paid Ads,1,0,0
+1025,variant,Organic,1,0,0
+1026,variant,Paid Ads,1,0,0
+1027,variant,Organic,1,1,0
+1028,control,Email,1,0,0
+1029,control,Email,1,1,0
+1030,control,Paid Ads,1,0,0
+1031,control,Paid Ads,1,0,0
+1032,variant,Paid Ads,1,0,0
+1033,control,Organic,1,0,0
+1034,variant,Paid Ads,1,0,0
+1035,control,Email,1,0,0
+1036,variant,Organic,1,0,0
+1037,variant,Paid Ads,1,1,0
+1038,control,Organic,1,0,0
+1039,control,Organic,1,1,0
+1040,control,Paid Ads,1,1,0
+1041,control,Organic,1,1,1
+1042,variant,Email,1,1,0
+1043,control,Email,1,0,0
+1044,control,Organic,1,0,0
+1045,variant,Paid Ads,1,1,0
+1046,control,Organic,1,0,0
+1047,control,Email,1,0,0
+1048,control,Organic,1,1,0
+1049,control,Organic,1,1,0
+1050,control,Email,1,1,0
+1051,variant,Organic,1,1,1
+1052,control,Organic,1,1,0
+1053,control,Paid Ads,1,0,0
+1054,control,Paid Ads,1,1,0
+1055,control,Email,1,0,0
+1056,control,Email,1,0,0
+1057,variant,Email,1,1,1
+1058,control,Paid Ads,1,0,0
+1059,variant,Email,1,0,0
+1060,variant,Email,1,0,0
+1061,control,Email,1,1,0
+1062,control,Paid Ads,1,0,0
+1063,control,Organic,1,1,0
+1064,control,Email,1,0,0
+1065,variant,Organic,1,1,0
+1066,control,Email,1,1,0
+1067,control,Organic,1,0,0
+1068,control,Paid Ads,1,0,0
+1069,control,Paid Ads,1,0,0
+1070,control,Email,1,1,0
+1071,control,Organic,1,1,0
+1072,variant,Paid Ads,1,1,0
+1073,variant,Email,1,0,0
+1074,control,Email,1,1,0
+1075,control,Paid Ads,1,1,0
+1076,control,Paid Ads,1,1,0
+1077,variant,Email,1,1,0
+1078,control,Organic,1,0,0
+1079,variant,Organic,1,0,0
+1080,control,Organic,1,1,0
+1081,control,Email,1,1,0
+1082,control,Paid Ads,1,0,0
+1083,control,Email,1,0,0
+1084,variant,Paid Ads,1,0,0
+1085,variant,Organic,1,0,0
+1086,control,Organic,1,0,0
+1087,control,Paid Ads,1,1,1
+1088,variant,Paid Ads,1,1,0
+1089,variant,Email,1,0,0
+1090,variant,Organic,1,0,0
+1091,variant,Email,1,0,0
+1092,control,Email,1,0,0
+1093,variant,Email,1,1,0
+1094,control,Organic,1,1,0
+1095,variant,Email,1,0,0
+1096,variant,Email,1,1,0
+1097,variant,Email,1,1,0
+1098,variant,Email,1,1,0
+1099,variant,Email,1,0,0
+1100,control,Email,1,1,0
+1101,control,Organic,1,0,0
+1102,variant,Email,1,0,0
+1103,variant,Paid Ads,1,0,0
+1104,control,Email,1,0,0
+1105,variant,Email,1,0,0
+1106,variant,Organic,1,0,0
+1107,control,Organic,1,0,0
+1108,variant,Paid Ads,1,1,0
+1109,variant,Paid Ads,1,1,0
+1110,control,Organic,1,0,0
+1111,control,Organic,1,1,0
+1112,control,Email,1,1,0
+1113,variant,Organic,1,1,0
+1114,control,Paid Ads,1,0,0
+1115,control,Email,1,1,0
+1116,control,Paid Ads,1,1,0
+1117,control,Email,1,1,0
+1118,control,Organic,1,0,0
+1119,control,Paid Ads,1,0,0
+1120,variant,Email,1,1,0
+1121,variant,Email,1,0,0
+1122,control,Organic,1,0,0
+1123,control,Organic,1,0,0
+1124,control,Organic,1,1,0
+1125,variant,Paid Ads,1,1,0
+1126,variant,Email,1,0,0
+1127,variant,Organic,1,1,0
+1128,variant,Paid Ads,1,0,0
+1129,variant,Paid Ads,1,1,0
+1130,variant,Paid Ads,1,1,0
+1131,variant,Organic,1,1,0
+1132,variant,Organic,1,1,0
+1133,variant,Email,1,0,0
+1134,control,Email,1,1,0
+1135,control,Organic,1,0,0
+1136,control,Paid Ads,1,1,1
+1137,control,Paid Ads,1,1,0
+1138,variant,Paid Ads,1,1,0
+1139,variant,Email,1,0,0
+1140,control,Paid Ads,1,1,1
+1141,variant,Email,1,0,0
+1142,control,Email,1,0,0
+1143,variant,Paid Ads,1,1,0
+1144,control,Paid Ads,1,0,0
+1145,variant,Organic,1,1,0
+1146,variant,Organic,1,0,0
+1147,control,Paid Ads,1,0,0
+1148,variant,Email,1,1,0
+1149,control,Email,1,0,0
+1150,control,Email,1,0,0
+1151,control,Email,1,1,0
+1152,control,Email,1,0,0
+1153,variant,Organic,1,1,0
+1154,variant,Paid Ads,1,0,0
+1155,variant,Organic,1,1,0
+1156,control,Email,1,1,0
+1157,variant,Email,1,1,0
+1158,control,Email,1,0,0
+1159,variant,Email,1,1,0
+1160,variant,Paid Ads,1,1,0
+1161,variant,Email,1,1,0
+1162,control,Paid Ads,1,0,0
+1163,variant,Email,1,1,0
+1164,variant,Paid Ads,1,1,0
+1165,control,Organic,1,0,0
+1166,variant,Email,1,0,0
+1167,control,Paid Ads,1,1,0
+1168,variant,Organic,1,0,0
+1169,control,Email,1,1,0
+1170,control,Email,1,1,0
+1171,variant,Email,1,1,0
+1172,control,Paid Ads,1,0,0
+1173,control,Paid Ads,1,0,0
+1174,control,Organic,1,1,0
+1175,control,Paid Ads,1,0,0
+1176,control,Paid Ads,1,1,0
+1177,control,Email,1,0,0
+1178,variant,Email,1,0,0
+1179,control,Email,1,0,0
+1180,control,Email,1,0,0
+1181,variant,Email,1,1,1
+1182,variant,Email,1,0,0
+1183,variant,Email,1,0,0
+1184,variant,Organic,1,0,0
+1185,variant,Organic,1,0,0
+1186,variant,Organic,1,0,0
+1187,variant,Organic,1,1,0
+1188,control,Email,1,0,0
+1189,control,Organic,1,0,0
+1190,variant,Email,1,0,0
+1191,control,Organic,1,1,0
+1192,control,Paid Ads,1,0,0
+1193,control,Organic,1,0,0
+1194,variant,Organic,1,1,0
+1195,variant,Email,1,1,0
+1196,control,Organic,1,0,0
+1197,variant,Paid Ads,1,0,0
+1198,control,Email,1,1,0
+1199,control,Email,1,0,0
+1200,control,Organic,1,1,0
+1201,control,Email,1,1,0
+1202,variant,Email,1,0,0
+1203,variant,Email,1,0,0
+1204,variant,Email,1,0,0
+1205,control,Email,1,1,1
+1206,variant,Email,1,0,0
+1207,control,Paid Ads,1,0,0
+1208,variant,Organic,1,1,0
+1209,control,Paid Ads,1,1,0
+1210,control,Email,1,0,0
+1211,control,Email,1,1,0
+1212,variant,Organic,1,0,0
+1213,variant,Paid Ads,1,0,0
+1214,variant,Organic,1,0,0
+1215,variant,Paid Ads,1,0,0
+1216,control,Email,1,0,0
+1217,variant,Organic,1,0,0
+1218,variant,Organic,1,1,1
+1219,control,Email,1,1,0
+1220,control,Organic,1,1,0
+1221,control,Paid Ads,1,0,0
+1222,variant,Paid Ads,1,0,0
+1223,control,Paid Ads,1,0,0
+1224,control,Paid Ads,1,1,1
+1225,control,Email,1,1,0
+1226,variant,Organic,1,0,0
+1227,control,Paid Ads,1,0,0
+1228,variant,Email,1,0,0
+1229,variant,Organic,1,0,0
+1230,control,Organic,1,0,0
+1231,control,Email,1,1,0
+1232,variant,Email,1,1,0
+1233,control,Paid Ads,1,0,0
+1234,control,Organic,1,0,0
+1235,variant,Organic,1,1,0
+1236,variant,Email,1,0,0
+1237,control,Organic,1,0,0
+1238,variant,Paid Ads,1,0,0
+1239,control,Organic,1,0,0
+1240,control,Email,1,0,0
+1241,control,Email,1,1,0
+1242,variant,Paid Ads,1,0,0
+1243,control,Paid Ads,1,0,0
+1244,control,Organic,1,1,0
+1245,control,Organic,1,0,0
+1246,variant,Email,1,1,0
+1247,variant,Paid Ads,1,1,0
+1248,variant,Paid Ads,1,0,0
+1249,variant,Paid Ads,1,1,0
+1250,variant,Organic,1,0,0
+1251,control,Paid Ads,1,1,0
+1252,variant,Email,1,0,0
+1253,variant,Email,1,1,0
+1254,variant,Organic,1,1,0
+1255,control,Organic,1,0,0
+1256,variant,Paid Ads,1,0,0
+1257,variant,Organic,1,1,0
+1258,control,Email,1,1,0
+1259,variant,Paid Ads,1,0,0
+1260,control,Email,1,1,0
+1261,control,Paid Ads,1,0,0
+1262,control,Organic,1,0,0
+1263,control,Paid Ads,1,0,0
+1264,control,Paid Ads,1,0,0
+1265,variant,Email,1,1,0
+1266,control,Email,1,0,0
+1267,control,Paid Ads,1,1,0
+1268,variant,Organic,1,0,0
+1269,control,Organic,1,0,0
+1270,variant,Email,1,0,0
+1271,variant,Organic,1,0,0
+1272,variant,Email,1,0,0
+1273,control,Organic,1,0,0
+1274,control,Paid Ads,1,0,0
+1275,control,Email,1,0,0
+1276,variant,Email,1,0,0
+1277,control,Paid Ads,1,0,0
+1278,control,Email,1,1,0
+1279,control,Organic,1,1,0
+1280,variant,Organic,1,0,0
+1281,variant,Email,1,0,0
+1282,control,Organic,1,0,0
+1283,control,Email,1,1,0
+1284,control,Paid Ads,1,0,0
+1285,control,Email,1,0,0
+1286,variant,Paid Ads,1,0,0
+1287,variant,Organic,1,0,0
+1288,variant,Paid Ads,1,0,0
+1289,variant,Organic,1,1,0
+1290,control,Email,1,0,0
+1291,control,Organic,1,1,0
+1292,control,Email,1,0,0
+1293,variant,Email,1,0,0
+1294,control,Paid Ads,1,1,0
+1295,variant,Paid Ads,1,0,0
+1296,variant,Paid Ads,1,1,0
+1297,control,Paid Ads,1,0,0
+1298,control,Organic,1,0,0
+1299,control,Organic,1,1,1
+1300,variant,Organic,1,0,0
+1301,control,Email,1,1,0
+1302,variant,Organic,1,0,0
+1303,control,Organic,1,1,0
+1304,variant,Organic,1,0,0
+1305,variant,Paid Ads,1,0,0
+1306,control,Organic,1,1,0
+1307,variant,Email,1,1,0
+1308,variant,Paid Ads,1,1,1
+1309,control,Email,1,1,0
+1310,variant,Organic,1,1,0
+1311,control,Paid Ads,1,0,0
+1312,variant,Email,1,0,0
+1313,control,Organic,1,0,0
+1314,control,Email,1,0,0
+1315,variant,Email,1,0,0
+1316,variant,Email,1,0,0
+1317,variant,Organic,1,0,0
+1318,variant,Organic,1,1,0
+1319,variant,Email,1,0,0
+1320,control,Paid Ads,1,0,0
+1321,variant,Paid Ads,1,0,0
+1322,control,Organic,1,1,0
+1323,control,Organic,1,1,0
+1324,variant,Organic,1,1,0
+1325,control,Organic,1,0,0
+1326,control,Organic,1,0,0
+1327,control,Paid Ads,1,0,0
+1328,control,Organic,1,0,0
+1329,variant,Email,1,0,0
+1330,control,Email,1,0,0
+1331,variant,Paid Ads,1,0,0
+1332,variant,Email,1,1,0
+1333,control,Paid Ads,1,1,0
+1334,variant,Paid Ads,1,0,0
+1335,variant,Email,1,0,0
+1336,variant,Organic,1,0,0
+1337,control,Email,1,0,0
+1338,variant,Email,1,1,0
+1339,variant,Paid Ads,1,0,0
+1340,variant,Email,1,1,0
+1341,control,Paid Ads,1,0,0
+1342,variant,Organic,1,1,0
+1343,control,Organic,1,0,0
+1344,control,Organic,1,1,0
+1345,control,Email,1,0,0
+1346,control,Paid Ads,1,1,0
+1347,control,Organic,1,0,0
+1348,control,Paid Ads,1,0,0
+1349,variant,Paid Ads,1,1,0
+1350,control,Organic,1,1,0
+1351,variant,Organic,1,1,0
+1352,variant,Paid Ads,1,1,1
+1353,control,Organic,1,1,0
+1354,variant,Paid Ads,1,0,0
+1355,variant,Paid Ads,1,0,0
+1356,variant,Organic,1,0,0
+1357,variant,Email,1,1,0
+1358,control,Organic,1,0,0
+1359,variant,Email,1,0,0
+1360,control,Paid Ads,1,1,0
+1361,variant,Paid Ads,1,1,0
+1362,variant,Email,1,0,0
+1363,control,Paid Ads,1,0,0
+1364,variant,Email,1,0,0
+1365,variant,Email,1,0,0
+1366,variant,Paid Ads,1,0,0
+1367,control,Email,1,1,0
+1368,variant,Organic,1,1,1
+1369,control,Organic,1,1,0
+1370,variant,Paid Ads,1,0,0
+1371,control,Paid Ads,1,1,1
+1372,control,Email,1,0,0
+1373,variant,Email,1,0,0
+1374,variant,Email,1,1,0
+1375,control,Email,1,0,0
+1376,control,Organic,1,0,0
+1377,variant,Organic,1,1,0
+1378,control,Paid Ads,1,0,0
+1379,variant,Email,1,1,0
+1380,variant,Email,1,0,0
+1381,variant,Paid Ads,1,1,0
+1382,variant,Email,1,0,0
+1383,control,Email,1,0,0
+1384,variant,Email,1,1,0
+1385,control,Email,1,0,0
+1386,variant,Email,1,0,0
+1387,control,Paid Ads,1,0,0
+1388,variant,Email,1,0,0
+1389,control,Paid Ads,1,0,0
+1390,control,Email,1,0,0
+1391,variant,Organic,1,1,1
+1392,variant,Organic,1,0,0
+1393,variant,Organic,1,0,0
+1394,variant,Organic,1,0,0
+1395,control,Paid Ads,1,0,0
+1396,variant,Paid Ads,1,1,1
+1397,control,Email,1,0,0
+1398,control,Organic,1,1,1
+1399,variant,Paid Ads,1,0,0
+1400,control,Email,1,1,0
+1401,control,Email,1,0,0
+1402,control,Paid Ads,1,1,0
+1403,control,Organic,1,0,0
+1404,variant,Email,1,0,0
+1405,variant,Organic,1,0,0
+1406,variant,Organic,1,0,0
+1407,variant,Organic,1,1,0
+1408,control,Email,1,0,0
+1409,control,Organic,1,0,0
+1410,variant,Email,1,1,0
+1411,variant,Organic,1,0,0
+1412,variant,Email,1,1,0
+1413,control,Organic,1,1,0
+1414,variant,Paid Ads,1,1,0
+1415,variant,Organic,1,1,0
+1416,variant,Organic,1,0,0
+1417,control,Email,1,0,0
+1418,control,Email,1,0,0
+1419,control,Organic,1,0,0
+1420,control,Paid Ads,1,1,0
+1421,control,Paid Ads,1,1,0
+1422,control,Email,1,0,0
+1423,control,Paid Ads,1,0,0
+1424,control,Organic,1,1,0
+1425,variant,Email,1,0,0
+1426,variant,Organic,1,0,0
+1427,control,Email,1,0,0
+1428,control,Email,1,1,0
+1429,variant,Email,1,0,0
+1430,control,Email,1,1,0
+1431,control,Paid Ads,1,1,0
+1432,control,Organic,1,0,0
+1433,variant,Organic,1,0,0
+1434,variant,Organic,1,1,0
+1435,variant,Email,1,0,0
+1436,variant,Paid Ads,1,1,0
+1437,variant,Organic,1,1,0
+1438,control,Paid Ads,1,1,0
+1439,variant,Email,1,1,0
+1440,control,Organic,1,1,0
+1441,control,Paid Ads,1,1,0
+1442,variant,Email,1,0,0
+1443,variant,Paid Ads,1,0,0
+1444,control,Organic,1,0,0
+1445,control,Organic,1,1,0
+1446,control,Email,1,0,0
+1447,variant,Email,1,1,0
+1448,variant,Email,1,0,0
+1449,variant,Paid Ads,1,1,0
+1450,variant,Paid Ads,1,0,0
+1451,variant,Paid Ads,1,1,0
+1452,control,Email,1,0,0
+1453,variant,Organic,1,0,0
+1454,control,Organic,1,0,0
+1455,control,Paid Ads,1,1,0
+1456,control,Paid Ads,1,0,0
+1457,variant,Organic,1,0,0
+1458,variant,Organic,1,1,0
+1459,variant,Paid Ads,1,1,0
+1460,control,Paid Ads,1,1,0
+1461,control,Organic,1,0,0
+1462,control,Email,1,0,0
+1463,control,Paid Ads,1,1,0
+1464,control,Organic,1,0,0
+1465,control,Organic,1,1,1
+1466,variant,Organic,1,0,0
+1467,variant,Organic,1,0,0
+1468,variant,Email,1,0,0
+1469,variant,Organic,1,0,0
+1470,control,Paid Ads,1,0,0
+1471,control,Email,1,0,0
+1472,variant,Organic,1,1,0
+1473,control,Email,1,0,0
+1474,variant,Paid Ads,1,1,0
+1475,variant,Organic,1,1,0
+1476,variant,Paid Ads,1,0,0
+1477,control,Organic,1,0,0
+1478,variant,Organic,1,1,0
+1479,variant,Organic,1,1,0
+1480,variant,Organic,1,1,0
+1481,control,Organic,1,1,0
+1482,control,Email,1,1,0
+1483,variant,Organic,1,0,0
+1484,control,Organic,1,0,0
+1485,control,Email,1,1,0
+1486,control,Email,1,0,0
+1487,control,Email,1,1,0
+1488,control,Email,1,0,0
+1489,control,Email,1,0,0
+1490,control,Email,1,1,1
+1491,control,Organic,1,1,0
+1492,control,Organic,1,0,0
+1493,control,Paid Ads,1,0,0
+1494,variant,Organic,1,1,0
+1495,variant,Organic,1,0,0
+1496,control,Email,1,1,0
+1497,variant,Email,1,0,0
+1498,variant,Organic,1,1,0
+1499,control,Paid Ads,1,1,0
+1500,control,Email,1,0,0
+1501,control,Organic,1,0,0
+1502,variant,Organic,1,0,0
+1503,variant,Paid Ads,1,1,1
+1504,control,Paid Ads,1,0,0
+1505,control,Email,1,1,0
+1506,control,Paid Ads,1,0,0
+1507,variant,Organic,1,0,0
+1508,variant,Organic,1,0,0
+1509,variant,Paid Ads,1,0,0
+1510,variant,Paid Ads,1,0,0
+1511,control,Paid Ads,1,1,0
+1512,control,Paid Ads,1,1,1
+1513,control,Email,1,0,0
+1514,control,Paid Ads,1,1,0
+1515,variant,Email,1,1,0
+1516,variant,Organic,1,1,0
+1517,control,Paid Ads,1,0,0
+1518,control,Email,1,0,0
+1519,variant,Paid Ads,1,0,0
+1520,control,Organic,1,1,1
+1521,variant,Organic,1,0,0
+1522,control,Organic,1,0,0
+1523,control,Paid Ads,1,0,0
+1524,control,Paid Ads,1,0,0
+1525,control,Email,1,1,0
+1526,control,Organic,1,0,0
+1527,control,Paid Ads,1,0,0
+1528,control,Organic,1,1,0
+1529,variant,Organic,1,1,0
+1530,variant,Email,1,1,0
+1531,variant,Email,1,1,1
+1532,variant,Email,1,1,0
+1533,variant,Email,1,1,0
+1534,control,Organic,1,0,0
+1535,control,Email,1,1,0
+1536,variant,Email,1,1,0
+1537,control,Email,1,1,0
+1538,variant,Email,1,0,0
+1539,variant,Organic,1,0,0
+1540,control,Email,1,0,0
+1541,control,Organic,1,0,0
+1542,control,Paid Ads,1,0,0
+1543,variant,Organic,1,1,0
+1544,control,Organic,1,0,0
+1545,variant,Email,1,0,0
+1546,variant,Paid Ads,1,0,0
+1547,variant,Paid Ads,1,1,0
+1548,control,Paid Ads,1,0,0
+1549,control,Paid Ads,1,0,0
+1550,variant,Organic,1,0,0
+1551,control,Paid Ads,1,0,0
+1552,control,Organic,1,1,0
+1553,control,Organic,1,1,1
+1554,variant,Organic,1,0,0
+1555,variant,Paid Ads,1,0,0
+1556,control,Email,1,1,0
+1557,variant,Email,1,0,0
+1558,control,Paid Ads,1,0,0
+1559,control,Email,1,0,0
+1560,control,Email,1,1,0
+1561,control,Organic,1,0,0
+1562,variant,Organic,1,0,0
+1563,variant,Paid Ads,1,1,0
+1564,variant,Paid Ads,1,0,0
+1565,control,Email,1,0,0
+1566,control,Organic,1,1,0
+1567,control,Paid Ads,1,0,0
+1568,variant,Paid Ads,1,1,0
+1569,control,Paid Ads,1,0,0
+1570,variant,Paid Ads,1,0,0
+1571,variant,Paid Ads,1,0,0
+1572,variant,Paid Ads,1,0,0
+1573,variant,Email,1,0,0
+1574,variant,Organic,1,1,0
+1575,variant,Organic,1,0,0
+1576,control,Paid Ads,1,0,0
+1577,control,Organic,1,0,0
+1578,variant,Organic,1,1,0
+1579,variant,Organic,1,0,0
+1580,control,Paid Ads,1,0,0
+1581,variant,Paid Ads,1,0,0
+1582,variant,Organic,1,0,0
+1583,control,Organic,1,0,0
+1584,variant,Paid Ads,1,1,0
+1585,variant,Email,1,0,0
+1586,variant,Organic,1,0,0
+1587,control,Email,1,0,0
+1588,control,Organic,1,1,0
+1589,control,Email,1,0,0
+1590,variant,Email,1,0,0
+1591,variant,Email,1,0,0
+1592,control,Paid Ads,1,0,0
+1593,variant,Email,1,0,0
+1594,variant,Email,1,0,0
+1595,variant,Email,1,0,0
+1596,variant,Organic,1,0,0
+1597,variant,Email,1,0,0
+1598,control,Organic,1,0,0
+1599,variant,Email,1,0,0
+1600,control,Email,1,1,0
+1601,variant,Paid Ads,1,1,1
+1602,control,Organic,1,1,0
+1603,variant,Email,1,1,0
+1604,control,Organic,1,1,0
+1605,variant,Organic,1,1,1
+1606,control,Paid Ads,1,0,0
+1607,variant,Paid Ads,1,1,0
+1608,control,Paid Ads,1,0,0
+1609,variant,Paid Ads,1,0,0
+1610,control,Paid Ads,1,1,0
+1611,control,Paid Ads,1,0,0
+1612,variant,Paid Ads,1,0,0
+1613,variant,Paid Ads,1,1,0
+1614,control,Email,1,0,0
+1615,variant,Organic,1,0,0
+1616,control,Paid Ads,1,1,0
+1617,control,Paid Ads,1,1,0
+1618,control,Organic,1,0,0
+1619,variant,Email,1,0,0
+1620,control,Organic,1,0,0
+1621,control,Organic,1,1,0
+1622,variant,Paid Ads,1,0,0
+1623,variant,Organic,1,0,0
+1624,variant,Organic,1,0,0
+1625,variant,Paid Ads,1,0,0
+1626,control,Paid Ads,1,1,0
+1627,control,Paid Ads,1,0,0
+1628,control,Paid Ads,1,1,1
+1629,control,Organic,1,0,0
+1630,variant,Organic,1,1,1
+1631,control,Email,1,1,0
+1632,control,Email,1,0,0
+1633,variant,Organic,1,0,0
+1634,control,Email,1,1,0
+1635,control,Organic,1,1,0
+1636,control,Email,1,0,0
+1637,control,Paid Ads,1,1,0
+1638,control,Email,1,1,0
+1639,control,Paid Ads,1,1,0
+1640,variant,Paid Ads,1,1,0
+1641,variant,Paid Ads,1,0,0
+1642,control,Paid Ads,1,0,0
+1643,control,Email,1,0,0
+1644,variant,Organic,1,1,0
+1645,control,Paid Ads,1,1,0
+1646,control,Email,1,1,0
+1647,control,Paid Ads,1,0,0
+1648,variant,Email,1,0,0
+1649,control,Email,1,1,0
+1650,variant,Email,1,0,0
+1651,control,Organic,1,0,0
+1652,variant,Email,1,1,0
+1653,variant,Email,1,0,0
+1654,control,Organic,1,0,0
+1655,variant,Organic,1,0,0
+1656,control,Email,1,0,0
+1657,variant,Organic,1,1,0
+1658,control,Paid Ads,1,0,0
+1659,control,Paid Ads,1,0,0
+1660,variant,Organic,1,0,0
+1661,control,Organic,1,1,0
+1662,control,Email,1,0,0
+1663,variant,Organic,1,0,0
+1664,control,Email,1,0,0
+1665,control,Paid Ads,1,0,0
+1666,variant,Organic,1,0,0
+1667,variant,Email,1,1,0
+1668,control,Email,1,1,0
+1669,control,Paid Ads,1,0,0
+1670,variant,Organic,1,0,0
+1671,variant,Paid Ads,1,1,0
+1672,control,Email,1,0,0
+1673,variant,Email,1,1,1
+1674,control,Organic,1,0,0
+1675,control,Email,1,1,0
+1676,control,Organic,1,1,0
+1677,control,Paid Ads,1,1,0
+1678,control,Organic,1,1,0
+1679,variant,Organic,1,0,0
+1680,variant,Email,1,1,1
+1681,variant,Email,1,0,0
+1682,variant,Organic,1,0,0
+1683,control,Email,1,1,0
+1684,control,Email,1,1,0
+1685,control,Email,1,1,0
+1686,control,Organic,1,0,0
+1687,variant,Email,1,1,0
+1688,control,Organic,1,1,0
+1689,control,Email,1,0,0
+1690,variant,Paid Ads,1,0,0
+1691,variant,Email,1,0,0
+1692,variant,Email,1,0,0
+1693,variant,Organic,1,1,0
+1694,control,Organic,1,1,0
+1695,control,Email,1,1,0
+1696,variant,Paid Ads,1,1,1
+1697,control,Email,1,0,0
+1698,control,Email,1,1,0
+1699,control,Paid Ads,1,0,0
+1700,variant,Organic,1,1,0
+1701,control,Email,1,0,0
+1702,variant,Organic,1,1,0
+1703,control,Organic,1,0,0
+1704,control,Paid Ads,1,0,0
+1705,control,Paid Ads,1,1,0
+1706,variant,Organic,1,0,0
+1707,control,Email,1,1,0
+1708,variant,Organic,1,0,0
+1709,variant,Email,1,1,0
+1710,variant,Email,1,0,0
+1711,control,Paid Ads,1,0,0
+1712,control,Email,1,0,0
+1713,control,Email,1,0,0
+1714,control,Organic,1,0,0
+1715,variant,Paid Ads,1,0,0
+1716,variant,Email,1,0,0
+1717,variant,Email,1,0,0
+1718,control,Paid Ads,1,1,0
+1719,variant,Organic,1,1,0
+1720,control,Paid Ads,1,0,0
+1721,variant,Paid Ads,1,1,0
+1722,control,Email,1,1,0
+1723,control,Email,1,0,0
+1724,variant,Organic,1,1,0
+1725,variant,Email,1,0,0
+1726,variant,Email,1,0,0
+1727,variant,Paid Ads,1,0,0
+1728,control,Email,1,1,0
+1729,variant,Organic,1,1,1
+1730,variant,Paid Ads,1,0,0
+1731,variant,Organic,1,0,0
+1732,control,Paid Ads,1,1,1
+1733,control,Email,1,0,0
+1734,variant,Paid Ads,1,0,0
+1735,control,Paid Ads,1,1,0
+1736,variant,Email,1,1,0
+1737,control,Email,1,1,0
+1738,control,Organic,1,1,0
+1739,control,Organic,1,1,1
+1740,control,Email,1,0,0
+1741,variant,Email,1,0,0
+1742,variant,Email,1,0,0
+1743,variant,Paid Ads,1,1,0
+1744,control,Paid Ads,1,1,0
+1745,variant,Paid Ads,1,0,0
+1746,variant,Email,1,1,0
+1747,variant,Organic,1,0,0
+1748,control,Email,1,0,0
+1749,control,Paid Ads,1,0,0
+1750,control,Paid Ads,1,0,0
+1751,variant,Email,1,1,0
+1752,variant,Email,1,0,0
+1753,variant,Paid Ads,1,1,0
+1754,control,Paid Ads,1,0,0
+1755,control,Paid Ads,1,0,0
+1756,variant,Email,1,1,0
+1757,control,Paid Ads,1,0,0
+1758,control,Paid Ads,1,0,0
+1759,control,Organic,1,0,0
+1760,control,Email,1,1,0
+1761,variant,Organic,1,0,0
+1762,control,Organic,1,0,0
+1763,control,Paid Ads,1,0,0
+1764,control,Email,1,0,0
+1765,control,Paid Ads,1,1,0
+1766,variant,Email,1,0,0
+1767,variant,Organic,1,0,0
+1768,control,Email,1,0,0
+1769,control,Paid Ads,1,0,0
+1770,control,Paid Ads,1,1,0
+1771,control,Paid Ads,1,0,0
+1772,control,Email,1,1,0
+1773,control,Organic,1,0,0
+1774,variant,Organic,1,0,0
+1775,control,Email,1,1,0
+1776,variant,Paid Ads,1,0,0
+1777,variant,Organic,1,1,0
+1778,control,Paid Ads,1,1,0
+1779,variant,Email,1,0,0
+1780,variant,Paid Ads,1,0,0
+1781,variant,Organic,1,1,1
+1782,variant,Organic,1,0,0
+1783,variant,Paid Ads,1,0,0
+1784,variant,Email,1,0,0
+1785,control,Paid Ads,1,0,0
+1786,variant,Email,1,1,1
+1787,variant,Paid Ads,1,0,0
+1788,variant,Organic,1,0,0
+1789,control,Email,1,1,1
+1790,variant,Email,1,0,0
+1791,control,Email,1,0,0
+1792,variant,Organic,1,1,0
+1793,control,Paid Ads,1,0,0
+1794,control,Organic,1,1,0
+1795,variant,Email,1,1,0
+1796,variant,Paid Ads,1,0,0
+1797,control,Organic,1,0,0
+1798,variant,Email,1,0,0
+1799,control,Email,1,0,0
+1800,control,Organic,1,1,1
+1801,control,Organic,1,1,1
+1802,control,Organic,1,0,0
+1803,control,Email,1,1,0
+1804,variant,Organic,1,1,0
+1805,control,Email,1,1,1
+1806,control,Organic,1,0,0
+1807,variant,Email,1,0,0
+1808,control,Email,1,0,0
+1809,variant,Paid Ads,1,1,0
+1810,variant,Organic,1,0,0
+1811,variant,Organic,1,0,0
+1812,control,Email,1,0,0
+1813,control,Email,1,0,0
+1814,control,Email,1,0,0
+1815,variant,Paid Ads,1,1,0
+1816,control,Paid Ads,1,0,0
+1817,variant,Email,1,0,0
+1818,control,Organic,1,0,0
+1819,variant,Organic,1,0,0
+1820,control,Paid Ads,1,0,0
+1821,control,Paid Ads,1,0,0
+1822,control,Email,1,0,0
+1823,variant,Organic,1,0,0
+1824,variant,Email,1,0,0
+1825,control,Paid Ads,1,0,0
+1826,control,Organic,1,1,0
+1827,variant,Organic,1,1,0
+1828,variant,Paid Ads,1,0,0
+1829,variant,Email,1,0,0
+1830,control,Email,1,1,0
+1831,variant,Organic,1,0,0
+1832,control,Paid Ads,1,1,0
+1833,variant,Organic,1,1,0
+1834,control,Paid Ads,1,0,0
+1835,variant,Email,1,0,0
+1836,variant,Paid Ads,1,1,0
+1837,variant,Email,1,0,0
+1838,variant,Paid Ads,1,0,0
+1839,variant,Organic,1,0,0
+1840,control,Email,1,0,0
+1841,variant,Organic,1,1,0
+1842,variant,Organic,1,1,0
+1843,variant,Email,1,1,0
+1844,control,Email,1,0,0
+1845,variant,Organic,1,0,0
+1846,control,Organic,1,0,0
+1847,variant,Organic,1,0,0
+1848,variant,Organic,1,0,0
+1849,control,Email,1,1,0
+1850,variant,Email,1,1,1
+1851,control,Organic,1,0,0
+1852,control,Paid Ads,1,1,0
+1853,variant,Paid Ads,1,0,0
+1854,control,Email,1,0,0
+1855,variant,Organic,1,1,0
+1856,variant,Organic,1,0,0
+1857,control,Email,1,1,0
+1858,control,Paid Ads,1,1,0
+1859,control,Paid Ads,1,0,0
+1860,control,Paid Ads,1,1,0
+1861,variant,Email,1,0,0
+1862,variant,Paid Ads,1,0,0
+1863,control,Email,1,0,0
+1864,variant,Email,1,0,0
+1865,variant,Organic,1,1,0
+1866,variant,Paid Ads,1,0,0
+1867,variant,Email,1,1,0
+1868,control,Paid Ads,1,0,0
+1869,control,Paid Ads,1,0,0
+1870,variant,Organic,1,1,0
+1871,control,Paid Ads,1,0,0
+1872,control,Organic,1,0,0
+1873,control,Email,1,0,0
+1874,variant,Paid Ads,1,0,0
+1875,variant,Email,1,0,0
+1876,variant,Paid Ads,1,1,0
+1877,control,Email,1,0,0
+1878,variant,Paid Ads,1,0,0
+1879,variant,Paid Ads,1,1,1
+1880,control,Paid Ads,1,0,0
+1881,variant,Paid Ads,1,1,0
+1882,variant,Paid Ads,1,0,0
+1883,control,Paid Ads,1,0,0
+1884,control,Paid Ads,1,1,1
+1885,control,Paid Ads,1,1,0
+1886,variant,Paid Ads,1,1,0
+1887,variant,Email,1,0,0
+1888,variant,Organic,1,0,0
+1889,control,Paid Ads,1,0,0
+1890,control,Organic,1,0,0
+1891,variant,Paid Ads,1,1,0
+1892,variant,Paid Ads,1,0,0
+1893,control,Email,1,1,0
+1894,control,Email,1,1,0
+1895,control,Organic,1,0,0
+1896,control,Email,1,0,0
+1897,variant,Email,1,1,0
+1898,control,Organic,1,1,0
+1899,variant,Email,1,0,0
+1900,variant,Paid Ads,1,0,0
+1901,variant,Organic,1,0,0
+1902,control,Organic,1,1,0
+1903,control,Paid Ads,1,0,0
+1904,control,Email,1,1,0
+1905,control,Organic,1,0,0
+1906,variant,Organic,1,0,0
+1907,control,Paid Ads,1,0,0
+1908,control,Paid Ads,1,0,0
+1909,variant,Email,1,0,0
+1910,control,Organic,1,0,0
+1911,variant,Email,1,0,0
+1912,variant,Email,1,0,0
+1913,variant,Paid Ads,1,0,0
+1914,variant,Organic,1,1,0
+1915,variant,Organic,1,0,0
+1916,variant,Organic,1,0,0
+1917,variant,Paid Ads,1,0,0
+1918,variant,Paid Ads,1,1,0
+1919,control,Paid Ads,1,0,0
+1920,control,Paid Ads,1,1,0
+1921,control,Paid Ads,1,1,0
+1922,control,Organic,1,1,0
+1923,variant,Email,1,0,0
+1924,control,Organic,1,1,0
+1925,variant,Email,1,0,0
+1926,control,Paid Ads,1,1,0
+1927,control,Email,1,1,0
+1928,control,Organic,1,0,0
+1929,variant,Organic,1,1,1
+1930,control,Email,1,0,0
+1931,variant,Paid Ads,1,1,0
+1932,variant,Paid Ads,1,0,0
+1933,control,Organic,1,0,0
+1934,control,Email,1,0,0
+1935,control,Paid Ads,1,1,0
+1936,variant,Paid Ads,1,0,0
+1937,control,Organic,1,0,0
+1938,variant,Paid Ads,1,0,0
+1939,variant,Email,1,1,0
+1940,control,Organic,1,0,0
+1941,control,Organic,1,0,0
+1942,variant,Email,1,0,0
+1943,variant,Organic,1,0,0
+1944,variant,Paid Ads,1,0,0
+1945,control,Paid Ads,1,0,0
+1946,variant,Email,1,1,1
+1947,control,Paid Ads,1,0,0
+1948,variant,Email,1,0,0
+1949,variant,Email,1,0,0
+1950,control,Paid Ads,1,1,0
+1951,variant,Email,1,1,0
+1952,control,Paid Ads,1,1,0
+1953,control,Organic,1,0,0
+1954,variant,Organic,1,0,0
+1955,control,Email,1,0,0
+1956,control,Paid Ads,1,0,0
+1957,variant,Paid Ads,1,0,0
+1958,control,Organic,1,1,0
+1959,control,Organic,1,1,0
+1960,control,Paid Ads,1,1,0
+1961,variant,Email,1,0,0
+1962,control,Organic,1,1,0
+1963,variant,Email,1,0,0
+1964,variant,Email,1,0,0
+1965,control,Organic,1,1,0
+1966,control,Email,1,0,0
+1967,control,Email,1,0,0
+1968,variant,Paid Ads,1,0,0
+1969,control,Email,1,1,0
+1970,control,Paid Ads,1,1,0
+1971,control,Organic,1,0,0
+1972,control,Organic,1,1,0
+1973,control,Paid Ads,1,0,0
+1974,variant,Organic,1,0,0
+1975,variant,Email,1,1,0
+1976,control,Email,1,1,1
+1977,control,Email,1,1,0
+1978,control,Organic,1,0,0
+1979,control,Email,1,1,0
+1980,variant,Organic,1,1,0
+1981,control,Email,1,1,0
+1982,variant,Paid Ads,1,0,0
+1983,variant,Organic,1,1,0
+1984,control,Organic,1,0,0
+1985,variant,Email,1,0,0
+1986,variant,Organic,1,0,0
+1987,variant,Organic,1,0,0
+1988,variant,Paid Ads,1,0,0
+1989,control,Paid Ads,1,1,0
+1990,control,Email,1,0,0
+1991,variant,Paid Ads,1,1,1
+1992,control,Email,1,0,0
+1993,control,Email,1,0,0
+1994,control,Email,1,0,0
+1995,control,Organic,1,0,0
+1996,control,Paid Ads,1,0,0
+1997,variant,Email,1,0,0
+1998,control,Paid Ads,1,0,0
+1999,control,Email,1,0,0
+2000,control,Paid Ads,1,0,0
+2001,control,Paid Ads,1,0,0
+2002,variant,Email,1,0,0
+2003,variant,Organic,1,1,0
+2004,variant,Paid Ads,1,1,0
+2005,variant,Organic,1,1,0
+2006,control,Organic,1,0,0
+2007,variant,Email,1,1,0
+2008,control,Email,1,1,0
+2009,control,Email,1,1,0
+2010,control,Paid Ads,1,0,0
+2011,control,Email,1,1,0
+2012,control,Email,1,1,0
+2013,variant,Paid Ads,1,0,0
+2014,variant,Paid Ads,1,1,0
+2015,variant,Email,1,0,0
+2016,variant,Email,1,0,0
+2017,control,Email,1,0,0
+2018,variant,Email,1,1,1
+2019,control,Organic,1,0,0
+2020,variant,Organic,1,0,0
+2021,control,Email,1,0,0
+2022,control,Organic,1,0,0
+2023,variant,Paid Ads,1,0,0
+2024,control,Organic,1,1,0
+2025,control,Organic,1,1,0
+2026,variant,Email,1,0,0
+2027,control,Organic,1,0,0
+2028,variant,Organic,1,0,0
+2029,variant,Organic,1,1,0
+2030,variant,Organic,1,0,0
+2031,control,Paid Ads,1,0,0
+2032,control,Email,1,0,0
+2033,control,Email,1,1,0
+2034,variant,Paid Ads,1,1,1
+2035,control,Organic,1,1,0
+2036,variant,Paid Ads,1,1,0
+2037,variant,Organic,1,0,0
+2038,control,Paid Ads,1,0,0
+2039,variant,Email,1,0,0
+2040,control,Email,1,0,0
+2041,control,Email,1,0,0
+2042,control,Organic,1,0,0
+2043,control,Organic,1,0,0
+2044,control,Paid Ads,1,1,0
+2045,variant,Paid Ads,1,1,0
+2046,variant,Email,1,1,1
+2047,variant,Organic,1,1,0
+2048,control,Paid Ads,1,0,0
+2049,control,Organic,1,1,0
+2050,control,Organic,1,0,0
+2051,variant,Email,1,1,0
+2052,control,Email,1,0,0
+2053,variant,Organic,1,1,1
+2054,variant,Organic,1,0,0
+2055,control,Organic,1,0,0
+2056,control,Organic,1,1,0
+2057,variant,Email,1,0,0
+2058,control,Paid Ads,1,1,0
+2059,variant,Email,1,1,0
+2060,control,Paid Ads,1,1,0
+2061,control,Organic,1,1,0
+2062,variant,Paid Ads,1,1,0
+2063,control,Email,1,0,0
+2064,variant,Email,1,1,0
+2065,control,Organic,1,1,0
+2066,variant,Email,1,1,0
+2067,variant,Organic,1,0,0
+2068,control,Email,1,1,0
+2069,variant,Email,1,1,0
+2070,control,Organic,1,1,0
+2071,control,Paid Ads,1,0,0
+2072,control,Email,1,0,0
+2073,variant,Paid Ads,1,0,0
+2074,variant,Email,1,1,1
+2075,control,Email,1,1,0
+2076,control,Email,1,0,0
+2077,variant,Email,1,0,0
+2078,control,Paid Ads,1,0,0
+2079,control,Paid Ads,1,0,0
+2080,variant,Email,1,1,0
+2081,control,Email,1,1,0
+2082,variant,Paid Ads,1,0,0
+2083,control,Organic,1,0,0
+2084,variant,Organic,1,0,0
+2085,control,Paid Ads,1,1,0
+2086,control,Email,1,0,0
+2087,variant,Email,1,0,0
+2088,control,Organic,1,0,0
+2089,variant,Organic,1,1,0
+2090,control,Paid Ads,1,1,0
+2091,variant,Organic,1,1,0
+2092,variant,Paid Ads,1,0,0
+2093,variant,Organic,1,0,0
+2094,variant,Organic,1,0,0
+2095,control,Organic,1,1,1
+2096,control,Email,1,0,0
+2097,variant,Email,1,1,0
+2098,variant,Email,1,1,0
+2099,variant,Organic,1,1,0
+2100,control,Paid Ads,1,0,0
+2101,control,Paid Ads,1,0,0
+2102,control,Paid Ads,1,0,0
+2103,control,Paid Ads,1,1,0
+2104,variant,Email,1,1,0
+2105,variant,Email,1,0,0
+2106,variant,Organic,1,0,0
+2107,control,Organic,1,1,0
+2108,control,Paid Ads,1,1,0
+2109,control,Email,1,0,0
+2110,variant,Paid Ads,1,0,0
+2111,variant,Organic,1,0,0
+2112,control,Organic,1,0,0
+2113,variant,Paid Ads,1,1,0
+2114,control,Organic,1,1,1
+2115,control,Paid Ads,1,1,0
+2116,variant,Email,1,0,0
+2117,control,Paid Ads,1,1,0
+2118,variant,Email,1,0,0
+2119,control,Email,1,0,0
+2120,variant,Organic,1,0,0
+2121,variant,Organic,1,0,0
+2122,variant,Organic,1,1,0
+2123,control,Paid Ads,1,1,0
+2124,control,Paid Ads,1,0,0
+2125,variant,Organic,1,0,0
+2126,variant,Paid Ads,1,0,0
+2127,control,Organic,1,0,0
+2128,control,Paid Ads,1,1,0
+2129,control,Email,1,1,0
+2130,variant,Email,1,0,0
+2131,control,Organic,1,0,0
+2132,control,Paid Ads,1,0,0
+2133,variant,Paid Ads,1,1,1
+2134,control,Email,1,0,0
+2135,control,Email,1,0,0
+2136,control,Organic,1,1,1
+2137,variant,Email,1,0,0
+2138,variant,Organic,1,0,0
+2139,variant,Email,1,1,0
+2140,variant,Email,1,1,1
+2141,variant,Paid Ads,1,1,0
+2142,variant,Email,1,1,0
+2143,variant,Email,1,1,0
+2144,control,Organic,1,0,0
+2145,control,Email,1,0,0
+2146,variant,Organic,1,0,0
+2147,control,Email,1,0,0
+2148,control,Email,1,1,0
+2149,variant,Organic,1,1,0
+2150,control,Paid Ads,1,1,0
+2151,control,Organic,1,1,0
+2152,control,Organic,1,0,0
+2153,control,Organic,1,0,0
+2154,control,Paid Ads,1,1,0
+2155,variant,Email,1,0,0
+2156,variant,Organic,1,1,0
+2157,variant,Organic,1,1,1
+2158,control,Paid Ads,1,1,0
+2159,variant,Organic,1,1,0
+2160,control,Email,1,0,0
+2161,control,Paid Ads,1,1,0
+2162,control,Email,1,1,0
+2163,control,Email,1,0,0
+2164,variant,Paid Ads,1,1,0
+2165,variant,Organic,1,0,0
+2166,control,Email,1,1,0
+2167,variant,Email,1,0,0
+2168,control,Email,1,0,0
+2169,variant,Email,1,0,0
+2170,variant,Paid Ads,1,1,0
+2171,control,Paid Ads,1,0,0
+2172,variant,Email,1,0,0
+2173,control,Organic,1,0,0
+2174,variant,Email,1,1,0
+2175,control,Organic,1,0,0
+2176,control,Email,1,0,0
+2177,variant,Organic,1,1,0
+2178,variant,Email,1,0,0
+2179,control,Organic,1,1,0
+2180,variant,Email,1,0,0
+2181,variant,Email,1,1,0
+2182,control,Organic,1,0,0
+2183,control,Paid Ads,1,0,0
+2184,variant,Organic,1,1,0
+2185,control,Paid Ads,1,1,1
+2186,control,Email,1,1,0
+2187,control,Organic,1,0,0
+2188,variant,Organic,1,0,0
+2189,variant,Organic,1,0,0
+2190,control,Paid Ads,1,1,0
+2191,variant,Paid Ads,1,0,0
+2192,control,Email,1,0,0
+2193,variant,Paid Ads,1,0,0
+2194,control,Paid Ads,1,0,0
+2195,control,Email,1,0,0
+2196,variant,Organic,1,1,0
+2197,control,Organic,1,0,0
+2198,variant,Email,1,1,0
+2199,variant,Organic,1,0,0
+2200,control,Paid Ads,1,1,1
+2201,control,Email,1,1,0
+2202,variant,Email,1,0,0
+2203,control,Email,1,1,0
+2204,control,Organic,1,0,0
+2205,control,Email,1,1,0
+2206,control,Email,1,1,0
+2207,control,Email,1,0,0
+2208,variant,Organic,1,0,0
+2209,variant,Paid Ads,1,0,0
+2210,control,Email,1,0,0
+2211,control,Paid Ads,1,0,0
+2212,control,Organic,1,0,0
+2213,variant,Organic,1,0,0
+2214,control,Organic,1,1,0
+2215,variant,Organic,1,0,0
+2216,variant,Paid Ads,1,0,0
+2217,variant,Email,1,1,0
+2218,control,Organic,1,0,0
+2219,variant,Organic,1,0,0
+2220,control,Paid Ads,1,0,0
+2221,variant,Paid Ads,1,1,0
+2222,control,Organic,1,1,0
+2223,variant,Email,1,0,0
+2224,control,Email,1,1,0
+2225,variant,Organic,1,0,0
+2226,control,Paid Ads,1,1,1
+2227,control,Organic,1,1,0
+2228,control,Organic,1,1,0
+2229,control,Paid Ads,1,0,0
+2230,variant,Organic,1,0,0
+2231,variant,Organic,1,0,0
+2232,control,Organic,1,1,0
+2233,variant,Paid Ads,1,0,0
+2234,control,Email,1,1,0
+2235,control,Email,1,1,0
+2236,variant,Paid Ads,1,0,0
+2237,control,Email,1,1,0
+2238,control,Organic,1,1,0
+2239,variant,Email,1,1,0
+2240,control,Organic,1,1,0
+2241,control,Email,1,1,1
+2242,control,Paid Ads,1,0,0
+2243,control,Email,1,1,0
+2244,variant,Email,1,0,0
+2245,variant,Email,1,1,0
+2246,variant,Paid Ads,1,1,0
+2247,control,Email,1,0,0
+2248,control,Paid Ads,1,1,0
+2249,variant,Organic,1,0,0
+2250,control,Email,1,0,0
+2251,control,Paid Ads,1,0,0
+2252,control,Paid Ads,1,1,0
+2253,control,Email,1,1,0
+2254,variant,Organic,1,1,0
+2255,variant,Paid Ads,1,0,0
+2256,variant,Email,1,1,0
+2257,control,Organic,1,1,0
+2258,variant,Paid Ads,1,0,0
+2259,variant,Paid Ads,1,0,0
+2260,control,Organic,1,0,0
+2261,control,Organic,1,1,0
+2262,variant,Email,1,1,0
+2263,variant,Email,1,1,0
+2264,variant,Paid Ads,1,0,0
+2265,variant,Organic,1,1,0
+2266,control,Organic,1,0,0
+2267,variant,Organic,1,0,0
+2268,variant,Paid Ads,1,1,0
+2269,control,Organic,1,0,0
+2270,variant,Organic,1,1,0
+2271,control,Paid Ads,1,0,0
+2272,control,Email,1,1,0
+2273,control,Email,1,0,0
+2274,variant,Paid Ads,1,1,0
+2275,variant,Organic,1,0,0
+2276,control,Paid Ads,1,0,0
+2277,variant,Email,1,1,0
+2278,variant,Email,1,0,0
+2279,control,Paid Ads,1,1,0
+2280,control,Paid Ads,1,1,0
+2281,variant,Email,1,0,0
+2282,control,Paid Ads,1,0,0
+2283,variant,Email,1,1,0
+2284,variant,Paid Ads,1,1,0
+2285,variant,Paid Ads,1,1,0
+2286,variant,Paid Ads,1,0,0
+2287,control,Email,1,1,0
+2288,control,Paid Ads,1,0,0
+2289,control,Email,1,1,0
+2290,control,Email,1,1,0
+2291,variant,Paid Ads,1,0,0
+2292,variant,Paid Ads,1,0,0
+2293,control,Email,1,0,0
+2294,variant,Email,1,0,0
+2295,variant,Organic,1,1,0
+2296,variant,Email,1,0,0
+2297,control,Organic,1,0,0
+2298,control,Organic,1,0,0
+2299,control,Organic,1,1,1
+2300,variant,Paid Ads,1,1,0
+2301,control,Paid Ads,1,0,0
+2302,control,Email,1,0,0
+2303,control,Organic,1,1,0
+2304,control,Paid Ads,1,1,0
+2305,control,Paid Ads,1,0,0
+2306,control,Paid Ads,1,0,0
+2307,variant,Paid Ads,1,0,0
+2308,variant,Paid Ads,1,0,0
+2309,control,Organic,1,1,0
+2310,control,Organic,1,1,0
+2311,variant,Organic,1,0,0
+2312,variant,Organic,1,1,0
+2313,control,Email,1,0,0
+2314,control,Organic,1,1,0
+2315,control,Paid Ads,1,1,0
+2316,control,Organic,1,0,0
+2317,variant,Email,1,0,0
+2318,control,Paid Ads,1,1,0
+2319,control,Organic,1,0,0
+2320,control,Organic,1,0,0
+2321,control,Organic,1,0,0
+2322,variant,Paid Ads,1,1,0
+2323,variant,Paid Ads,1,0,0
+2324,variant,Email,1,1,0
+2325,control,Paid Ads,1,0,0
+2326,control,Paid Ads,1,1,0
+2327,variant,Organic,1,1,0
+2328,control,Paid Ads,1,1,0
+2329,control,Organic,1,0,0
+2330,variant,Organic,1,1,0
+2331,variant,Paid Ads,1,1,0
+2332,variant,Email,1,0,0
+2333,variant,Email,1,0,0
+2334,control,Paid Ads,1,0,0
+2335,control,Email,1,0,0
+2336,variant,Organic,1,1,0
+2337,control,Organic,1,0,0
+2338,variant,Paid Ads,1,0,0
+2339,variant,Email,1,1,0
+2340,control,Email,1,0,0
+2341,variant,Organic,1,0,0
+2342,control,Paid Ads,1,0,0
+2343,control,Email,1,1,0
+2344,control,Paid Ads,1,1,1
+2345,control,Email,1,1,0
+2346,variant,Organic,1,0,0
+2347,control,Organic,1,1,0
+2348,variant,Paid Ads,1,0,0
+2349,variant,Organic,1,0,0
+2350,variant,Email,1,0,0
+2351,variant,Organic,1,1,0
+2352,control,Paid Ads,1,0,0
+2353,control,Paid Ads,1,0,0
+2354,variant,Paid Ads,1,0,0
+2355,variant,Email,1,0,0
+2356,control,Email,1,1,0
+2357,variant,Email,1,0,0
+2358,control,Email,1,1,0
+2359,variant,Email,1,0,0
+2360,control,Organic,1,1,0
+2361,variant,Email,1,1,1
+2362,variant,Email,1,0,0
+2363,control,Organic,1,0,0
+2364,variant,Email,1,1,0
+2365,variant,Paid Ads,1,1,0
+2366,control,Email,1,0,0
+2367,variant,Email,1,0,0
+2368,control,Paid Ads,1,1,0
+2369,control,Paid Ads,1,1,0
+2370,variant,Paid Ads,1,0,0
+2371,variant,Paid Ads,1,0,0
+2372,variant,Email,1,0,0
+2373,variant,Paid Ads,1,1,0
+2374,variant,Paid Ads,1,0,0
+2375,variant,Organic,1,1,0
+2376,variant,Paid Ads,1,0,0
+2377,control,Paid Ads,1,0,0
+2378,variant,Organic,1,0,0
+2379,control,Organic,1,1,0
+2380,variant,Email,1,1,0
+2381,variant,Organic,1,0,0
+2382,control,Email,1,1,0
+2383,variant,Organic,1,1,1
+2384,variant,Organic,1,0,0
+2385,control,Email,1,0,0
+2386,variant,Organic,1,0,0
+2387,variant,Email,1,0,0
+2388,variant,Organic,1,1,0
+2389,control,Paid Ads,1,0,0
+2390,variant,Organic,1,1,0
+2391,variant,Email,1,0,0
+2392,variant,Organic,1,1,0
+2393,variant,Email,1,0,0
+2394,control,Email,1,0,0
+2395,control,Paid Ads,1,0,0
+2396,variant,Paid Ads,1,0,0
+2397,variant,Email,1,1,0
+2398,control,Organic,1,0,0
+2399,control,Email,1,1,0
+2400,variant,Email,1,0,0
+2401,control,Organic,1,0,0
+2402,variant,Organic,1,0,0
+2403,control,Organic,1,1,0
+2404,control,Organic,1,1,0
+2405,control,Email,1,0,0
+2406,control,Email,1,0,0
+2407,variant,Paid Ads,1,0,0
+2408,control,Email,1,1,0
+2409,control,Organic,1,1,0
+2410,variant,Paid Ads,1,0,0
+2411,control,Organic,1,1,0
+2412,control,Email,1,0,0
+2413,variant,Paid Ads,1,1,0
+2414,control,Organic,1,0,0
+2415,variant,Paid Ads,1,1,0
+2416,variant,Paid Ads,1,0,0
+2417,variant,Email,1,1,0
+2418,variant,Organic,1,1,0
+2419,control,Paid Ads,1,1,1
+2420,variant,Paid Ads,1,1,0
+2421,control,Organic,1,1,0
+2422,control,Paid Ads,1,0,0
+2423,control,Paid Ads,1,0,0
+2424,control,Paid Ads,1,0,0
+2425,control,Organic,1,1,0
+2426,control,Organic,1,0,0
+2427,control,Organic,1,1,0
+2428,control,Organic,1,1,0
+2429,control,Email,1,0,0
+2430,control,Paid Ads,1,0,0
+2431,variant,Organic,1,0,0
+2432,variant,Paid Ads,1,0,0
+2433,variant,Paid Ads,1,0,0
+2434,control,Email,1,0,0
+2435,variant,Organic,1,1,0
+2436,variant,Organic,1,1,0
+2437,variant,Paid Ads,1,0,0
+2438,control,Organic,1,0,0
+2439,control,Paid Ads,1,0,0
+2440,control,Paid Ads,1,1,0
+2441,control,Email,1,1,0
+2442,variant,Email,1,0,0
+2443,variant,Email,1,0,0
+2444,variant,Paid Ads,1,1,0
+2445,variant,Organic,1,1,0
+2446,control,Email,1,0,0
+2447,control,Organic,1,1,0
+2448,control,Email,1,0,0
+2449,variant,Email,1,0,0
+2450,control,Paid Ads,1,1,0
+2451,control,Email,1,1,0
+2452,variant,Email,1,0,0
+2453,variant,Paid Ads,1,1,0
+2454,control,Organic,1,0,0
+2455,control,Email,1,1,0
+2456,control,Paid Ads,1,0,0
+2457,control,Email,1,1,0
+2458,control,Paid Ads,1,1,1
+2459,control,Organic,1,0,0
+2460,variant,Organic,1,1,0
+2461,variant,Paid Ads,1,1,0
+2462,variant,Paid Ads,1,1,0
+2463,control,Paid Ads,1,0,0
+2464,variant,Organic,1,1,1
+2465,control,Email,1,1,0
+2466,control,Organic,1,0,0
+2467,variant,Paid Ads,1,1,1
+2468,control,Paid Ads,1,0,0
+2469,control,Organic,1,0,0
+2470,variant,Paid Ads,1,0,0
+2471,variant,Organic,1,0,0
+2472,variant,Paid Ads,1,1,0
+2473,control,Email,1,0,0
+2474,variant,Email,1,1,0
+2475,variant,Paid Ads,1,0,0
+2476,control,Organic,1,0,0
+2477,variant,Email,1,0,0
+2478,variant,Organic,1,0,0
+2479,variant,Paid Ads,1,1,0
+2480,control,Organic,1,1,0
+2481,control,Email,1,1,0
+2482,control,Organic,1,0,0
+2483,control,Organic,1,0,0
+2484,variant,Paid Ads,1,0,0
+2485,control,Paid Ads,1,0,0
+2486,control,Paid Ads,1,0,0
+2487,variant,Email,1,1,0
+2488,variant,Email,1,0,0
+2489,variant,Paid Ads,1,1,0
+2490,control,Paid Ads,1,0,0
+2491,control,Email,1,0,0
+2492,control,Email,1,1,0
+2493,variant,Email,1,0,0
+2494,variant,Email,1,1,0
+2495,control,Paid Ads,1,1,0
+2496,variant,Email,1,0,0
+2497,variant,Paid Ads,1,1,0
+2498,variant,Organic,1,0,0
+2499,control,Organic,1,0,0
+2500,variant,Email,1,1,0
+2501,variant,Organic,1,0,0
+2502,control,Organic,1,1,0
+2503,control,Organic,1,1,0
+2504,variant,Email,1,1,0
+2505,variant,Email,1,0,0
+2506,control,Organic,1,0,0
+2507,control,Paid Ads,1,1,0
+2508,variant,Organic,1,0,0
+2509,variant,Email,1,0,0
+2510,variant,Email,1,0,0
+2511,variant,Email,1,0,0
+2512,control,Organic,1,0,0
+2513,variant,Paid Ads,1,1,0
+2514,variant,Email,1,1,0
+2515,control,Email,1,0,0
+2516,variant,Organic,1,0,0
+2517,control,Paid Ads,1,0,0
+2518,variant,Organic,1,1,0
+2519,variant,Email,1,0,0
+2520,control,Paid Ads,1,1,0
+2521,control,Paid Ads,1,0,0
+2522,variant,Email,1,1,0
+2523,variant,Paid Ads,1,0,0
+2524,variant,Paid Ads,1,1,0
+2525,control,Organic,1,0,0
+2526,variant,Email,1,1,0
+2527,control,Email,1,0,0
+2528,control,Email,1,1,0
+2529,variant,Email,1,1,0
+2530,control,Email,1,0,0
+2531,variant,Paid Ads,1,1,0
+2532,variant,Organic,1,1,0
+2533,variant,Email,1,0,0
+2534,variant,Organic,1,0,0
+2535,variant,Organic,1,0,0
+2536,control,Paid Ads,1,1,0
+2537,control,Email,1,1,0
+2538,variant,Paid Ads,1,0,0
+2539,variant,Email,1,0,0
+2540,control,Paid Ads,1,1,0
+2541,control,Organic,1,1,0
+2542,control,Email,1,0,0
+2543,control,Organic,1,1,1
+2544,variant,Organic,1,0,0
+2545,variant,Paid Ads,1,0,0
+2546,control,Email,1,1,0
+2547,variant,Organic,1,0,0
+2548,control,Paid Ads,1,0,0
+2549,variant,Email,1,0,0
+2550,control,Email,1,1,0
+2551,variant,Organic,1,1,0
+2552,control,Email,1,0,0
+2553,control,Organic,1,0,0
+2554,variant,Email,1,0,0
+2555,control,Paid Ads,1,0,0
+2556,variant,Organic,1,0,0
+2557,variant,Organic,1,1,0
+2558,control,Email,1,0,0
+2559,variant,Email,1,0,0
+2560,variant,Organic,1,0,0
+2561,variant,Email,1,0,0
+2562,variant,Paid Ads,1,1,0
+2563,variant,Email,1,0,0
+2564,control,Paid Ads,1,0,0
+2565,variant,Paid Ads,1,0,0
+2566,variant,Paid Ads,1,0,0
+2567,variant,Paid Ads,1,0,0
+2568,variant,Paid Ads,1,0,0
+2569,variant,Email,1,0,0
+2570,control,Paid Ads,1,0,0
+2571,variant,Email,1,0,0
+2572,control,Paid Ads,1,0,0
+2573,control,Organic,1,1,0
+2574,control,Paid Ads,1,0,0
+2575,control,Organic,1,0,0
+2576,variant,Paid Ads,1,0,0
+2577,control,Paid Ads,1,0,0
+2578,control,Paid Ads,1,1,1
+2579,variant,Organic,1,0,0
+2580,variant,Organic,1,1,0
+2581,variant,Paid Ads,1,0,0
+2582,control,Email,1,0,0
+2583,variant,Paid Ads,1,1,0
+2584,variant,Organic,1,0,0
+2585,control,Paid Ads,1,0,0
+2586,variant,Organic,1,0,0
+2587,variant,Organic,1,1,0
+2588,variant,Organic,1,0,0
+2589,variant,Paid Ads,1,1,0
+2590,control,Organic,1,0,0
+2591,variant,Organic,1,1,0
+2592,variant,Paid Ads,1,0,0
+2593,control,Organic,1,1,0
+2594,variant,Paid Ads,1,0,0
+2595,control,Organic,1,1,0
+2596,variant,Email,1,0,0
+2597,control,Email,1,0,0
+2598,control,Organic,1,0,0
+2599,control,Email,1,0,0
+2600,control,Paid Ads,1,0,0
+2601,variant,Email,1,1,0
+2602,control,Organic,1,1,0
+2603,variant,Organic,1,0,0
+2604,control,Paid Ads,1,1,0
+2605,control,Organic,1,0,0
+2606,control,Paid Ads,1,0,0
+2607,variant,Email,1,1,0
+2608,control,Email,1,1,0
+2609,variant,Paid Ads,1,1,0
+2610,variant,Paid Ads,1,0,0
+2611,variant,Organic,1,1,0
+2612,variant,Email,1,0,0
+2613,variant,Paid Ads,1,0,0
+2614,variant,Email,1,0,0
+2615,variant,Paid Ads,1,1,1
+2616,variant,Email,1,1,1
+2617,variant,Organic,1,1,0
+2618,control,Email,1,0,0
+2619,control,Email,1,0,0
+2620,control,Email,1,0,0
+2621,control,Email,1,0,0
+2622,control,Email,1,0,0
+2623,variant,Organic,1,1,0
+2624,variant,Paid Ads,1,0,0
+2625,variant,Email,1,0,0
+2626,variant,Organic,1,0,0
+2627,variant,Email,1,0,0
+2628,variant,Email,1,0,0
+2629,variant,Paid Ads,1,1,0
+2630,control,Email,1,1,0
+2631,control,Organic,1,1,0
+2632,control,Organic,1,0,0
+2633,control,Paid Ads,1,0,0
+2634,variant,Email,1,0,0
+2635,variant,Organic,1,1,0
+2636,variant,Email,1,1,0
+2637,control,Email,1,0,0
+2638,variant,Email,1,0,0
+2639,variant,Paid Ads,1,0,0
+2640,variant,Email,1,1,0
+2641,control,Organic,1,1,0
+2642,variant,Email,1,0,0
+2643,control,Organic,1,0,0
+2644,control,Email,1,0,0
+2645,control,Organic,1,0,0
+2646,control,Organic,1,0,0
+2647,variant,Email,1,0,0
+2648,control,Email,1,1,0
+2649,control,Organic,1,1,0
+2650,variant,Paid Ads,1,0,0
+2651,variant,Email,1,1,1
+2652,control,Paid Ads,1,0,0
+2653,variant,Email,1,0,0
+2654,control,Email,1,0,0
+2655,control,Email,1,0,0
+2656,control,Email,1,0,0
+2657,control,Paid Ads,1,0,0
+2658,variant,Email,1,0,0
+2659,control,Organic,1,1,0
+2660,variant,Organic,1,0,0
+2661,variant,Paid Ads,1,0,0
+2662,variant,Email,1,0,0
+2663,variant,Organic,1,1,0
+2664,control,Paid Ads,1,0,0
+2665,variant,Email,1,1,0
+2666,control,Organic,1,0,0
+2667,variant,Organic,1,0,0
+2668,variant,Paid Ads,1,0,0
+2669,control,Email,1,0,0
+2670,control,Email,1,0,0
+2671,control,Organic,1,0,0
+2672,variant,Organic,1,1,0
+2673,variant,Organic,1,0,0
+2674,control,Email,1,0,0
+2675,control,Paid Ads,1,1,0
+2676,control,Paid Ads,1,0,0
+2677,control,Email,1,1,0
+2678,variant,Paid Ads,1,1,0
+2679,control,Organic,1,0,0
+2680,control,Paid Ads,1,0,0
+2681,control,Paid Ads,1,0,0
+2682,control,Paid Ads,1,1,0
+2683,variant,Organic,1,1,0
+2684,control,Email,1,1,0
+2685,variant,Organic,1,1,0
+2686,control,Email,1,1,0
+2687,control,Email,1,0,0
+2688,variant,Email,1,0,0
+2689,control,Paid Ads,1,1,0
+2690,variant,Paid Ads,1,0,0
+2691,variant,Email,1,0,0
+2692,control,Email,1,1,0
+2693,variant,Paid Ads,1,0,0
+2694,variant,Organic,1,1,1
+2695,variant,Email,1,1,0
+2696,variant,Organic,1,0,0
+2697,variant,Paid Ads,1,1,1
+2698,variant,Email,1,0,0
+2699,variant,Organic,1,0,0
+2700,variant,Organic,1,0,0
+2701,control,Organic,1,0,0
+2702,control,Paid Ads,1,0,0
+2703,variant,Paid Ads,1,0,0
+2704,control,Organic,1,0,0
+2705,variant,Organic,1,0,0
+2706,variant,Paid Ads,1,1,0
+2707,control,Organic,1,1,0
+2708,variant,Organic,1,0,0
+2709,variant,Paid Ads,1,0,0
+2710,variant,Organic,1,0,0
+2711,variant,Organic,1,0,0
+2712,control,Organic,1,1,1
+2713,variant,Paid Ads,1,1,0
+2714,variant,Organic,1,0,0
+2715,variant,Paid Ads,1,0,0
+2716,control,Paid Ads,1,0,0
+2717,variant,Email,1,1,0
+2718,control,Email,1,0,0
+2719,control,Organic,1,1,0
+2720,variant,Paid Ads,1,1,0
+2721,variant,Email,1,0,0
+2722,control,Organic,1,0,0
+2723,variant,Email,1,1,1
+2724,control,Email,1,0,0
+2725,control,Paid Ads,1,0,0
+2726,variant,Paid Ads,1,0,0
+2727,variant,Email,1,1,0
+2728,control,Email,1,1,0
+2729,control,Paid Ads,1,1,0
+2730,control,Organic,1,1,0
+2731,control,Paid Ads,1,1,0
+2732,variant,Email,1,1,0
+2733,variant,Organic,1,0,0
+2734,variant,Email,1,0,0
+2735,variant,Organic,1,1,0
+2736,variant,Email,1,1,0
+2737,control,Organic,1,1,1
+2738,variant,Organic,1,0,0
+2739,variant,Email,1,1,0
+2740,variant,Organic,1,1,0
+2741,variant,Paid Ads,1,0,0
+2742,variant,Email,1,0,0
+2743,control,Paid Ads,1,0,0
+2744,control,Email,1,0,0
+2745,control,Organic,1,0,0
+2746,variant,Organic,1,0,0
+2747,control,Organic,1,0,0
+2748,control,Email,1,1,0
+2749,variant,Paid Ads,1,1,0
+2750,variant,Paid Ads,1,1,0
+2751,variant,Email,1,0,0
+2752,control,Email,1,0,0
+2753,control,Paid Ads,1,1,1
+2754,variant,Paid Ads,1,0,0
+2755,variant,Paid Ads,1,1,0
+2756,control,Paid Ads,1,1,0
+2757,control,Email,1,0,0
+2758,variant,Email,1,1,0
+2759,variant,Organic,1,0,0
+2760,control,Paid Ads,1,0,0
+2761,variant,Organic,1,1,0
+2762,control,Email,1,0,0
+2763,control,Email,1,1,0
+2764,control,Organic,1,0,0
+2765,control,Paid Ads,1,0,0
+2766,variant,Paid Ads,1,1,0
+2767,variant,Paid Ads,1,1,0
+2768,control,Paid Ads,1,0,0
+2769,control,Organic,1,0,0
+2770,control,Organic,1,1,0
+2771,control,Email,1,0,0
+2772,control,Paid Ads,1,1,0
+2773,variant,Paid Ads,1,0,0
+2774,variant,Paid Ads,1,1,1
+2775,variant,Organic,1,1,0
+2776,variant,Paid Ads,1,0,0
+2777,control,Organic,1,0,0
+2778,control,Paid Ads,1,1,0
+2779,control,Paid Ads,1,0,0
+2780,control,Email,1,1,0
+2781,control,Paid Ads,1,0,0
+2782,variant,Paid Ads,1,0,0
+2783,control,Email,1,0,0
+2784,variant,Organic,1,1,0
+2785,variant,Organic,1,0,0
+2786,variant,Paid Ads,1,1,1
+2787,variant,Organic,1,1,0
+2788,control,Paid Ads,1,0,0
+2789,variant,Email,1,0,0
+2790,variant,Email,1,1,0
+2791,variant,Paid Ads,1,0,0
+2792,control,Email,1,1,0
+2793,control,Email,1,0,0
+2794,control,Paid Ads,1,0,0
+2795,variant,Paid Ads,1,1,0
+2796,variant,Email,1,0,0
+2797,control,Organic,1,0,0
+2798,variant,Organic,1,0,0
+2799,control,Paid Ads,1,0,0
+2800,control,Paid Ads,1,0,0
+2801,variant,Organic,1,1,0
+2802,variant,Email,1,0,0
+2803,variant,Organic,1,0,0
+2804,variant,Organic,1,1,0
+2805,control,Organic,1,0,0
+2806,control,Organic,1,0,0
+2807,control,Paid Ads,1,1,0
+2808,control,Paid Ads,1,1,0
+2809,control,Email,1,0,0
+2810,variant,Email,1,1,0
+2811,control,Email,1,0,0
+2812,control,Email,1,1,0
+2813,control,Organic,1,0,0
+2814,variant,Paid Ads,1,0,0
+2815,variant,Paid Ads,1,0,0
+2816,variant,Email,1,0,0
+2817,variant,Email,1,0,0
+2818,control,Organic,1,1,0
+2819,control,Organic,1,0,0
+2820,variant,Email,1,0,0
+2821,variant,Paid Ads,1,0,0
+2822,control,Paid Ads,1,0,0
+2823,control,Paid Ads,1,1,0
+2824,variant,Email,1,0,0
+2825,variant,Paid Ads,1,0,0
+2826,variant,Organic,1,0,0
+2827,variant,Organic,1,1,0
+2828,control,Email,1,0,0
+2829,control,Organic,1,0,0
+2830,control,Email,1,0,0
+2831,variant,Paid Ads,1,0,0
+2832,variant,Paid Ads,1,0,0
+2833,control,Paid Ads,1,1,0
+2834,control,Organic,1,1,0
+2835,control,Email,1,1,0
+2836,control,Paid Ads,1,0,0
+2837,variant,Email,1,0,0
+2838,control,Paid Ads,1,0,0
+2839,control,Organic,1,1,0
+2840,control,Organic,1,1,0
+2841,control,Email,1,1,0
+2842,control,Organic,1,0,0
+2843,control,Organic,1,0,0
+2844,control,Email,1,0,0
+2845,variant,Paid Ads,1,0,0
+2846,variant,Organic,1,1,0
+2847,variant,Email,1,1,0
+2848,variant,Organic,1,0,0
+2849,control,Organic,1,0,0
+2850,variant,Organic,1,1,0
+2851,variant,Organic,1,1,0
+2852,control,Email,1,0,0
+2853,control,Email,1,0,0
+2854,variant,Email,1,0,0
+2855,variant,Organic,1,0,0
+2856,control,Organic,1,0,0
+2857,variant,Organic,1,1,0
+2858,control,Email,1,0,0
+2859,control,Organic,1,0,0
+2860,control,Paid Ads,1,0,0
+2861,control,Organic,1,1,0
+2862,variant,Paid Ads,1,1,0
+2863,control,Organic,1,0,0
+2864,control,Email,1,1,0
+2865,variant,Organic,1,1,0
+2866,control,Paid Ads,1,0,0
+2867,variant,Paid Ads,1,0,0
+2868,variant,Organic,1,1,0
+2869,variant,Paid Ads,1,1,0
+2870,control,Paid Ads,1,1,0
+2871,variant,Email,1,1,0
+2872,variant,Organic,1,1,0
+2873,control,Organic,1,0,0
+2874,variant,Organic,1,0,0
+2875,variant,Paid Ads,1,0,0
+2876,variant,Organic,1,0,0
+2877,variant,Organic,1,1,0
+2878,variant,Email,1,0,0
+2879,control,Email,1,1,0
+2880,variant,Email,1,0,0
+2881,variant,Paid Ads,1,0,0
+2882,control,Organic,1,0,0
+2883,control,Email,1,0,0
+2884,control,Email,1,1,0
+2885,variant,Email,1,1,0
+2886,control,Organic,1,1,0
+2887,variant,Organic,1,0,0
+2888,variant,Organic,1,0,0
+2889,control,Paid Ads,1,0,0
+2890,control,Paid Ads,1,0,0
+2891,variant,Email,1,1,1
+2892,control,Organic,1,1,0
+2893,variant,Email,1,1,0
+2894,control,Organic,1,0,0
+2895,control,Organic,1,1,0
+2896,control,Organic,1,0,0
+2897,variant,Paid Ads,1,1,0
+2898,control,Paid Ads,1,0,0
+2899,variant,Organic,1,0,0
+2900,variant,Email,1,0,0
+2901,variant,Organic,1,1,1
+2902,variant,Organic,1,0,0
+2903,control,Email,1,0,0
+2904,variant,Organic,1,1,0
+2905,variant,Email,1,0,0
+2906,control,Paid Ads,1,0,0
+2907,variant,Paid Ads,1,0,0
+2908,control,Email,1,0,0
+2909,variant,Paid Ads,1,1,0
+2910,control,Paid Ads,1,1,1
+2911,variant,Email,1,0,0
+2912,control,Paid Ads,1,1,0
+2913,variant,Organic,1,0,0
+2914,variant,Organic,1,0,0
+2915,control,Email,1,0,0
+2916,control,Paid Ads,1,0,0
+2917,control,Organic,1,0,0
+2918,control,Organic,1,1,0
+2919,variant,Paid Ads,1,1,0
+2920,variant,Paid Ads,1,0,0
+2921,control,Organic,1,1,0
+2922,variant,Organic,1,1,0
+2923,control,Email,1,1,0
+2924,control,Email,1,1,0
+2925,variant,Organic,1,0,0
+2926,variant,Email,1,1,0
+2927,variant,Organic,1,0,0
+2928,variant,Organic,1,0,0
+2929,variant,Email,1,0,0
+2930,variant,Email,1,0,0
+2931,variant,Paid Ads,1,0,0
+2932,control,Paid Ads,1,0,0
+2933,control,Paid Ads,1,0,0
+2934,control,Organic,1,1,0
+2935,control,Email,1,0,0
+2936,control,Organic,1,1,0
+2937,variant,Email,1,0,0
+2938,control,Organic,1,1,0
+2939,control,Paid Ads,1,0,0
+2940,control,Paid Ads,1,0,0
+2941,control,Paid Ads,1,0,0
+2942,control,Organic,1,1,0
+2943,control,Email,1,1,0
+2944,control,Email,1,0,0
+2945,variant,Paid Ads,1,0,0
+2946,variant,Paid Ads,1,1,1
+2947,control,Paid Ads,1,0,0
+2948,variant,Paid Ads,1,1,0
+2949,variant,Email,1,0,0
+2950,variant,Organic,1,0,0
+2951,variant,Organic,1,0,0
+2952,control,Organic,1,0,0
+2953,variant,Organic,1,1,0
+2954,variant,Paid Ads,1,1,0
+2955,variant,Paid Ads,1,0,0
+2956,control,Paid Ads,1,1,0
+2957,control,Organic,1,0,0
+2958,control,Paid Ads,1,0,0
+2959,control,Paid Ads,1,0,0
+2960,control,Email,1,1,0
+2961,control,Email,1,1,1
+2962,control,Paid Ads,1,1,0
+2963,variant,Email,1,1,0
+2964,variant,Email,1,1,0
+2965,variant,Paid Ads,1,1,0
+2966,control,Paid Ads,1,1,0
+2967,control,Paid Ads,1,1,0
+2968,control,Paid Ads,1,0,0
+2969,control,Organic,1,0,0
+2970,control,Organic,1,0,0
+2971,variant,Paid Ads,1,0,0
+2972,variant,Email,1,1,0
+2973,control,Paid Ads,1,0,0
+2974,control,Paid Ads,1,1,0
+2975,control,Email,1,0,0
+2976,control,Organic,1,0,0
+2977,variant,Paid Ads,1,0,0
+2978,control,Paid Ads,1,1,0
+2979,control,Organic,1,0,0
+2980,control,Organic,1,0,0
+2981,control,Email,1,1,0
+2982,variant,Organic,1,1,0
+2983,control,Organic,1,0,0
+2984,control,Organic,1,0,0
+2985,variant,Email,1,0,0
+2986,variant,Organic,1,1,0
+2987,variant,Organic,1,0,0
+2988,control,Email,1,0,0
+2989,control,Organic,1,0,0
+2990,variant,Organic,1,0,0
+2991,variant,Email,1,1,0
+2992,variant,Paid Ads,1,0,0
+2993,variant,Email,1,0,0
+2994,variant,Organic,1,0,0
+2995,variant,Organic,1,0,0
+2996,control,Organic,1,0,0
+2997,control,Email,1,1,0
+2998,control,Organic,1,1,1
+2999,variant,Organic,1,1,0
+3000,variant,Email,1,1,1
