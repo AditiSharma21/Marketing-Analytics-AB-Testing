@@ -22,9 +22,5 @@ It simulates real-world marketing data and demonstrates how data-driven decision
 - **Visualization**: Tableau
 - **IDE**: VS Code
 
----
 
 
-├── tableau/ # Tableau dashboards
-├── notebooks/ # Optional exploratory notebook
-└── README.md
