@@ -1,0 +1,8 @@
+A/B Testing Results (Purchase per Click)
+--------------------------------------
+Control purchase/click: 0.0979
+Variant purchase/click: 0.1393
+Lift: 42.28%
+Z-statistic: 2.2276
+P-value: 0.0259
+Decision: Reject Null Hypothesis
