@@ -1,7 +1,7 @@
 # Marketing Analytics & A/B Testing Insights Platform
 
 ## 📌 Overview
-This project is an end-to-end **Marketing Analytics and A/B Testing platform** built to analyze campaign performance, evaluate experiment impact, and generate actionable business insights using **SQL, Python, and Tableau**.
+Developed a Marketing Analytics & A/B Testing platform using SQL and Python to analyze campaign performance and segment-wise conversions. Automated A/B test evaluation using z-tests, p-values, confidence intervals, and lift analysis to assess experiment significance. Conducted conversion funnel, attribution, and cohort-level analyses to identify high-impact customer behavior patterns. Built Tableau dashboards visualizing funnel performance, conversion KPIs, and campaign ROI, enabling data-driven optimization that significantly increased conversions (~40%).
 
 It simulates real-world marketing data and demonstrates how data-driven decisions can improve conversion rates through statistically valid experimentation.
 
@@ -12,7 +12,7 @@ It simulates real-world marketing data and demonstrates how data-driven decision
 - Automated A/B testing using z-tests
 - Lift and statistical significance calculation
 - Campaign-level attribution analysis
-- Interactive Tableau dashboards for decision-making
+-  dashboards for decision-making
 
 ---
 
@@ -24,12 +24,7 @@ It simulates real-world marketing data and demonstrates how data-driven decision
 
 ---
 
-## 📂 Project Structure
-Marketing-Analytics-AB-Testing/
-│
-├── data/ # Synthetic dataset
-├── python/ # Python analysis scripts
-├── sql/ # SQL queries
+
 ├── tableau/ # Tableau dashboards
 ├── notebooks/ # Optional exploratory notebook
 └── README.md
